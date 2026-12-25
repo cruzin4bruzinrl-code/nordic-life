@@ -60,7 +60,7 @@ async function live(req, env) {
   if (!nyckel || env.ROSTER === 'av') return svar({ fel: 'Röster är av' }, 503);
   if (req.headers.get('Upgrade') !== 'websocket') return svar({ fel: 'Bara websocket' }, 426);
   let samma = false; try { samma = new URL(req.headers.get('origin') || '').host === url.host; } catch {} if (!samma) return svar({ fel: 'Fel ursprung' }, 403);
-  if (forMycket('live:' + ip) || (samtal.get(ip) || 0) >= 2) return svar({ fel: 'För många samtal' }, 429);
+  if (forMycket('live:' + ip) || (samtal.get(ip) || 0) >= 4) return svar({ fel: 'För många samtal' }, 429);
   const rost = ROST.has(url.searchParams.get('rost')) ? url.searchParams.get('rost') : 'Kore', alder = Math.max(16, Math.min(99, parseInt(url.searchParams.get('alder'), 10) || 40)), satt = SATT[url.searchParams.get('satt')] || SATT.lugn;
   const modeller = (env.GEMINI_LIVE_MODELS || 'gemini-3.8-live,gemini-4-live').split(',').map((x) => x.trim()).filter(Boolean), bas = env.GEMINI_WS || 'https://generativelanguage.googleapis.com';
   const par = new WebSocketPair(), [klient, server] = Object.values(par); server.accept(); const till = (o) => { try { server.send(JSON.stringify(o)); } catch {} };
