@@ -1,0 +1,4 @@
+/a/*
+  Cache-Control: public, max-age=31536000, immutable
+/spel-*
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,5 +1,5 @@
 // Nordic Life på Cloudflare Workers: spelet som vanliga filer, och en liten server mellan spelet och Gemini.
-// Nyckeln ligger bara i hemligheten GEMINI_API_KEY i Cloudflare. Den skickas aldrig till webbläsaren.
+// Nycklarna ligger bara i hemligheterna GEMINI_API_KEY och ELEVENLABS_API_KEY i Cloudflare. De skickas aldrig till webbläsaren.
 const MAX_TECKEN = 24000, MAX_RADER = 30;
 const svar = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra } });
 const vila = new Map(); // modell -> tid då den får användas igen
@@ -10,7 +10,7 @@ const forMycket = (ip) => { const nu = Date.now(), L = (besok.get(ip) || []).fil
 async function api(req, env) {
   const url = new URL(req.url), nyckel = env.GEMINI_API_KEY;
   const MODELLER = (env.GEMINI_MODELS || 'gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.8-flash').split(',').map((s) => s.trim()).filter(Boolean);
-  if (url.pathname.endsWith('/health')) return nyckel ? svar({ ok: true, modeller: MODELLER, live: env.ROSTER !== 'av' }) : svar({ ok: false, fel: 'GEMINI_API_KEY saknas' }, 503);
+  if (url.pathname.endsWith('/health')) return nyckel ? svar({ ok: true, modeller: MODELLER, live: env.ROSTER !== 'av', eleven: !!env.ELEVENLABS_API_KEY }) : svar({ ok: false, fel: 'GEMINI_API_KEY saknas', eleven: !!env.ELEVENLABS_API_KEY }, env.ELEVENLABS_API_KEY ? 200 : 503);
   if (req.method !== 'POST') return svar({ fel: 'Bara POST' }, 405);
   if (!nyckel) return svar({ fel: 'GEMINI_API_KEY saknas' }, 503);
 
@@ -82,11 +82,50 @@ async function live(req, env) {
   return new Response(null, { status: 101, webSocket: klient });
 }
 
+/* ---- ElevenLabs: röster och ljudeffekter. Servern väljer modell, röst och vilka effekter som får göras,
+   och sparar varje svar i Cloudflares cache så att samma replik bara kostar en gång. ---- */
+const EL = 'https://api.elevenlabs.io';
+const EFFEKT = {
+  knytnave: ['a single hard bare-knuckle punch landing on a jacket, close, dry, realistic', 0.6], kroppsslag: ['a dull heavy body blow against a thick winter coat, close, realistic', 0.6], fall: ['a person falling heavily into packed snow, clothes rustle, realistic', 1.2],
+  tradorr: ['an old wooden apartment door closing, latch click, indoors, realistic', 1.2], plat: ['a heavy steel cell door slamming shut, short echo', 1.8], svisch: ['a fast arm swing through the air with jacket sleeve rustle, short', 0.5],
+};
+const STIL = { lugn: { stability: 0.55, similarity_boost: 0.75, style: 0.1 }, varm: { stability: 0.45, similarity_boost: 0.75, style: 0.25 }, barsk: { stability: 0.4, similarity_boost: 0.8, style: 0.35 }, full: { stability: 0.28, similarity_boost: 0.7, style: 0.5 } };
+let roster = null, rosterT = 0; const dygn = new Map(); // ip -> [dag, tecken]
+async function elRoster(nyckel) { // kontots egna röster, uppdelade på kön och ålder
+  if (roster && Date.now() - rosterT < 36e5) return roster;
+  const r = await fetch(EL + '/v1/voices', { headers: { 'xi-api-key': nyckel }, signal: AbortSignal.timeout(8000) }); if (!r.ok) throw Object.assign(new Error('röster'), { status: r.status });
+  const V = ((await r.json()).voices || []).map((v) => ({ id: v.voice_id, k: String(v.labels?.gender || '').toLowerCase(), a: /old/i.test(v.labels?.age || '') ? 2 : /young/i.test(v.labels?.age || '') ? 0 : 1 })).filter((v) => v.id).sort((a, b) => a.a - b.a || (a.id < b.id ? -1 : 1));
+  roster = { M: V.filter((v) => v.k === 'male').map((v) => v.id), F: V.filter((v) => v.k === 'female').map((v) => v.id), alla: V.map((v) => v.id) }; rosterT = Date.now(); return roster;
+}
+async function eleven(req, env, ctx) {
+  const url = new URL(req.url), nyckel = env.ELEVENLABS_API_KEY; if (!nyckel) return svar({ fel: 'ELEVENLABS_API_KEY saknas' }, 503);
+  let samma = false; try { samma = new URL(req.headers.get('origin') || req.headers.get('referer') || '').host === url.host; } catch {} if (!samma) return svar({ fel: 'Fel ursprung' }, 403);
+  const ip = req.headers.get('cf-connecting-ip') || '-', minne = globalThis.caches?.default; let nyck, gor;
+  if (url.pathname === '/api/effekt') {
+    const id = url.searchParams.get('id'), e = Object.hasOwn(EFFEKT, id) ? EFFEKT[id] : null; if (!e) return svar({ fel: 'Okänt ljud' }, 404); nyck = 'effekt/' + id;
+    gor = () => fetch(EL + '/v1/sound-generation', { method: 'POST', headers: { 'xi-api-key': nyckel, 'Content-Type': 'application/json' }, body: JSON.stringify({ text: e[0], duration_seconds: e[1], prompt_influence: 0.6 }), signal: AbortSignal.timeout(25000) });
+  } else {
+    if (req.method !== 'POST') return svar({ fel: 'Bara POST' }, 405); let b; try { const x = await req.text(); if (x.length > 2000) return svar({ fel: 'För stort' }, 413); b = JSON.parse(x); } catch { return svar({ fel: 'Trasig JSON' }, 400); }
+    const t = typeof b?.t === 'string' ? b.t.trim().slice(0, 300) : '', r = /^[MF][1-5]$/.test(b?.r) ? b.r : 'M1', s = Object.hasOwn(STIL, b?.s) ? b.s : 'lugn'; if (!t) return svar({ fel: 'Ingen text' }, 400);
+    const h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))].map((x) => x.toString(16).padStart(2, '0')).join(''); nyck = `tal/${r}/${s}/${h}`;
+    gor = async () => {
+      const dag = Math.floor(Date.now() / 864e5), d = dygn.get(ip), an = d && d[0] === dag ? d[1] : 0; if (an + t.length > (+env.ELEVEN_TECKEN_PER_DYGN || 8000) || forMycket('el:' + ip)) return new Response(null, { status: 429 }); if (dygn.size > 5000) dygn.clear(); dygn.set(ip, [dag, an + t.length]);
+      const R = await elRoster(nyckel), L = R[r[0]].length ? R[r[0]] : R.alla; if (!L.length) return new Response(null, { status: 502 }); const i = +r[1] - 1, id = L[Math.min(L.length - 1, Math.round(i * (L.length - 1) / 4))];
+      return fetch(`${EL}/v1/text-to-speech/${id}?output_format=mp3_44100_64`, { method: 'POST', headers: { 'xi-api-key': nyckel, 'Content-Type': 'application/json' }, body: JSON.stringify({ text: t, model_id: env.ELEVEN_MODELL || 'eleven_flash_v2_5', language_code: 'fi', voice_settings: STIL[s] }), signal: AbortSignal.timeout(15000) });
+    };
+  }
+  const cacheReq = new Request(`https://${url.host}/__el/${nyck}`); if (minne) { const h = await minne.match(cacheReq); if (h) return h; }
+  let r; try { r = await gor(); } catch (e) { console.error('ElevenLabs', e?.name, e?.status || ''); return svar({ fel: 'ElevenLabs svarade inte' }, e?.status === 401 ? 503 : 502); }
+  if (!r.ok) { console.error('ElevenLabs', r.status); return svar({ fel: r.status === 401 ? 'Nyckeln fungerar inte eller saknar behörighet' : r.status === 402 || r.status === 429 ? 'Kvoten är slut' : 'ElevenLabs svarade inte' }, r.status === 401 ? 503 : r.status === 402 || r.status === 429 ? 429 : 502); }
+  const ut = new Response(await r.arrayBuffer(), { headers: { 'Content-Type': 'audio/mpeg', 'Cache-Control': 'public, max-age=2592000' } }); if (minne) ctx?.waitUntil?.(minne.put(cacheReq, ut.clone())); return ut;
+}
+
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const vag = new URL(req.url).pathname;
     if (vag === '/api/health' || vag === '/api/npc') return api(req, env);
     if (vag === '/api/live') return live(req, env);
+    if (vag === '/api/tal' || vag === '/api/effekt') return eleven(req, env, ctx);
     if (vag.startsWith('/api/')) return svar({ fel: 'Finns inte' }, 404);
     return env.ASSETS.fetch(req);
   },
