@@ -7,4 +7,6 @@
 3. Settings > Variables and Secrets: lägg till hemligheten `GEMINI_API_KEY`. Lägg aldrig nyckeln i det här repot.
 4. Öppna `/api/health` på sajten. Där ska det stå `"ok":true`.
 
+Låtar av Tikov: Aika ja rakkaus, Kaihoisa valssi, Katkeransuloinen jäähyväinen, Kaunis huone, Myrskyinen meri, Rakkauden näytelmä, Syksyn laulu.
+
 Röster: Supertonic 3 (OpenRAIL-M). Låtar: egna, spelade med FluidR3 GM (MIT). Modeller: MakeHuman och Poly Haven (CC0). Rörelser: mocap.cs.cmu.edu.
