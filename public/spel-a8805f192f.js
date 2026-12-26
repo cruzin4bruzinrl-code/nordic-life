@@ -42778,6 +42778,26 @@ var NXTupa = { nr: 1 };
 { let b0 = NXI.bygg; NXI.bygg = function (key) { if (/^tupa:/.test(key)) NXTupa.nr = +key.split(':')[1]; return b0.call(this, key); };
   let i0 = NXLeiri.init; NXLeiri.init = function (g) { let r = i0.call(this, g), T = this.BY.filter((b) => b.t === 'tupa'); T.forEach((b, i) => { let key = 'tupa:' + (i + 1), namn = i ? 'gäststugan' : 'familjens stuga', d = b.dorr; g.npcs.places[key] = { key, door: !0, x: b.ut.x, z: b.ut.z, ry: b.ry }; if (NXI.nm) NXI.nm[key] = namn; (NXBy.dorr ||= {})[key] = { x: b.ut.x, z: b.ut.z, ry: b.ry }; g.interaction.register(new Gm({ id: 'in:' + key, x: d.x, y: 1.4, z: d.z, radius: 1.8, prompt: () => 'Gå in i ' + namn, canInteract: () => !g.player.vehicle && !g.player.fordon && !NXI.z && !g.player.acting, onInteract: () => NXI.enter(key) })); });
     let t0 = this.tick; this.tick = function (dt) { if (NXI.z?.t === 'tupa' && NXM.sk) { let d = g.dayNight.night < 0.45 ? 1 : 0; if (NXM.sd !== d) { NXM.sd = d; NXM.sk.image = NXM.sb[d]; NXM.sk.needsUpdate = !0; } } return t0.call(this, dt); }; return r; }; }
+/* =====================================================================
+   BÖRJA OM – nollställer på riktigt var du än är (även i fängelset), och
+   en väg ut ur fängelset som behåller pengar, vänner och allt annat
+   ===================================================================== */
+var NXOm = {
+  K: 'slot0', las: 0,
+  /* efter det här får inget gammalt sparas igen innan sidan laddats om */
+  stopp(g) { this.las = 1; g.saveGame = () => Promise.resolve(!1); if (g.loop) g.loop.paused = !0; },
+  ladda() { location.replace(location.pathname + '?t=' + Date.now().toString(36)); },
+  async om(g) { this.stopp(g); await g.save.delete(this.K); try { localStorage.removeItem('nl-prat'); } catch {} this.ladda(); },
+  async ut(g) { await g.saveGame(); let t = await g.save.get(this.K), S = g.world.spawn; if (!t?.player) return NXI.toast('Det gick inte att läsa sparningen.'); this.stopp(g); let P = { ...t.player, van: null, x: S.x, y: 0, z: S.z, yaw: S.yaw || 0, pitch: 0 }; if (P.lag) P.lag = { ...P.lag, L: [], tj: null }; await g.save.set(this.K, { ...t, player: P }); this.ladda(); },
+  init(g) {
+    let set = g.save.set.bind(g.save), vakt = (k, v) => (this.las && k === this.K && !this.fri ? Promise.resolve(!1) : set(k, v)); g.save.set = vakt; let ut0 = this.ut; this.ut = async function (g_) { let s0 = this.stopp; this.stopp = function (x) { s0.call(this, x); this.fri = 1; }; try { return await ut0.call(this, g_); } finally { this.stopp = s0; } };
+    let b = document.getElementById('set-reset'); if (!b) return; b.textContent = 'Börja om'; let frag = (el, text, fn) => { let t = 0, n0 = el.textContent; return () => { if (performance.now() - t < 5000 && t) { el.textContent = 'Startar om …'; fn(); return; } t = performance.now(); el.textContent = text; setTimeout(() => { if (el.textContent === text) { el.textContent = n0; t = 0; } }, 5000); }; };
+    let om = frag(b, 'Säker? Allt raderas', () => this.om(g)); g.resetSave = async () => om(); let u = document.createElement('button'); u.id = 'set-fri'; u.textContent = 'Ut ur fängelset'; u.addEventListener('click', frag(u, 'Tryck igen: ut nu', () => this.ut(g))); b.parentNode.insertBefore(u, b); let visa = () => { u.style.display = NXV.s || NXCell.s || NXProc.on ? '' : 'none'; }; visa(); new MutationObserver(visa).observe(document.getElementById('settings'), { attributes: !0, attributeFilter: ['class'] });
+  }
+};
+/* länken …/#borja-om startar ett helt nytt spel */
+{ let P = uf.prototype, i0 = P.init; P.init = async function () { let r = await i0.call(this); if (/^#b(ö|%C3%B6|o)rja-om$/i.test(location.hash)) { await this.delete(NXOm.K); try { localStorage.removeItem('nl-prat'); } catch {} history.replaceState(null, '', location.pathname); } return r; }; }
+{ let i0 = NXLag.init; NXLag.init = function (g) { let r = i0.call(this, g); window.NXOm2 = NXOm; try { NXOm.init(g); } catch (e) { console.error('[Om]', e); } return r; }; }
 
 var nordicPost = null;
 function nxChar(g){ let m=fv(g), r=1; g.parser?.json?.scenes?.[0]?.extras?.real && (r=g.parser.json.scenes[0].extras.real); m.userData.real=r; return nxFing(m) }
