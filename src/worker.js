@@ -34,7 +34,7 @@ async function api(req, env) {
     else if (sist || role === 'user') contents.push({ role, parts: [{ text: m.text }] });
   }
   if (!contents.length) return svar({ fel: 'Ingen fråga' }, 400);
-  const body = JSON.stringify({ systemInstruction: { parts: [{ text: b.system }] }, contents, generationConfig: { temperature: 1, maxOutputTokens: 700, responseMimeType: 'application/json' } });
+  const body = JSON.stringify({ systemInstruction: { parts: [{ text: b.system }] }, contents, generationConfig: { temperature: 1, maxOutputTokens: 1500, responseMimeType: 'application/json' } });
 
   let sista = 502;
   for (const modell of MODELLER) {
