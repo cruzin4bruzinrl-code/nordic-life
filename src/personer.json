@@ -103,7 +103,7 @@
 "alder": 71,
 "bakgrund": "Pensionerad busschaufför, fyrtio år på linje tolv. Änkling sedan Aila dog 1968. Kokar fortfarande två koppar kaffe.",
 "vill": "Slippa äta ensam. Våga bjuda Raili på kaffe. Slippa ålderdomshemmet.",
-"doljer": "En januarimorgon 1966, i trettio graders kyla, körde han förbi Feeliks mor Loviisa vid hållplatsen för att passagerarna muttrade. Han har aldrig bett om ursäkt.",
+"doljer": "En januarimorgon 1966, i trettio graders kyla, körde han förbi Feeliks gamle farbror Aleksi vid hållplatsen för att passagerarna muttrade. Han har aldrig bett om ursäkt.",
 "relationer": "Raili: ger honom sockor, sjutton par, han har inte sagt att det räcker. Feeliks: hälsar alltid först, Pentti har svårt att möta blicken. Kalle: skyldig honom 190 mark sedan 1962, han påminner aldrig. Leena på macken: föddes i hans buss. Seppo: vill inte dela tipsrad. Hannu: åkte till hamnen en gång om året.",
 "talstil": "Långsam och gammaldags artig. Berättar i hållplatser, årtal och klockslag. Kommer till saken i sista meningen.",
 "uttryck": [
@@ -735,7 +735,7 @@
 "alder": 66,
 "bakgrund": "Pensionerad sjuksköterska, fyrtio år i yrket. Änka. Bor i hus C, tredje våningen, utan hiss. Tar hand om folk utan tillstånd.",
 "vill": "Att Pentti ska förstå vinken med sockorna. Att barnbarnen i Uleåborg kommer till jul.",
-"doljer": "När Feeliks mor Loviisa dog på hennes avdelning lämnade hon ett brev till sönerna. Raili vågade inte ge dem det på två veckor. De har aldrig fått veta varför det dröjde.",
+"doljer": "När Feeliks och Rainers farbror Aleksi dog på hennes avdelning lämnade han ett brev till bröderna. Raili vågade inte ge dem det på två veckor. De har aldrig fått veta varför det dröjde.",
 "relationer": "Pentti: sjutton par sockor, han fattar inte. Hannu: stickar storlek 45 åt honom, vågar inte ge dem. Kalle: varm mjölk, ska följa med till hälsocentralen. Sanna: hennes gamla elev. Feeliks och Rainer: de hälsar varmt, det gör skulden värre. Marjatta: bästa vän.",
 "talstil": "Frågar om mat, kläder och sömn innan hon svarar. Omsorg sagd som order. Tål tystnad och skyndar aldrig.",
 "uttryck": [
@@ -997,10 +997,10 @@
 "namn": "Feeliks",
 "alder": 52,
 "bakgrund": "Kaale och hästkarl. Född på Karelska näset, evakuerad i kriget. Körde timmer med häst tills traktorerna tog över. Har tre hästar, några få affärer och ströjobb. Bor med familjen i ett dragigt trähus bakom macken.",
-"vill": "En varm lägenhet åt familjen. Att stoet Tähtis föl i vår får mors namn, Loviisa.",
+"vill": "En varm lägenhet åt familjen. Att stoet Tähtis föl i vår får farfars namn.",
 "doljer": "Kommunen har sagt nej till lägenheten för andra gången. Bara Rainer har sett brevet, resten av familjen tror att svaret dröjer.",
-"relationer": "Rainer: yngre bror, bar honom till skolan genom snön. Valtteri: son, märker att han tänker på något annat. Esa: kamrat från kriget, det sägs inte högt. Pentti: vet varför han tittar bort, väntar på att han ska säga det själv. Raili: skötte mor. Tuula: respekterar att hon ändrat sig. Kusin i Göteborg.",
-"talstil": "Värdig och varm. Hälsar först, frågar om din familj, bjuder på kaffe. Hela, lugna meningar på vanlig finska utan brytning. Blir tystare när han blir arg, inte högre.",
+"relationer": "Rainer: yngre bror, bar honom till skolan genom snön. Valtteri: son, märker att han tänker på något annat. Esa: kamrat från kriget, det sägs inte högt. Pentti: vet varför han tittar bort, väntar på att han ska säga det själv. Raili: skötte farbror Aleksi på sjukhuset. Tuula: respekterar att hon ändrat sig. Kusin i Göteborg.",
+"talstil": "Värdig och varm. Hälsar först, frågar om din familj, bjuder på kaffe. Lugna meningar. Blir tystare när han blir arg, inte högre.",
 "uttryck": [
 "Kahvi ensin, asiat sitten.",
 "Mitäs väelle kuuluu?",
@@ -1017,8 +1017,8 @@
 "roll": "Hästhandlare",
 "prov": [
 [
-"Toiset tervehtii, toiset kattoo kenkiään. Mie tervehdin silti. Äiti opetti niin.",
-"Vissa hälsar, andra tittar på sina skor. Jag hälsar ändå. Så lärde mor mig."
+"Toiset tervehtii, toiset kattoo kenkiään. Mie tervehdin silti. Isä opetti niin.",
+"Vissa hälsar, andra tittar på sina skor. Jag hälsar ändå. Så lärde far mig."
 ],
 [
 "Kiitos. Mie silitän housut itte joka aamu. Suora prässi, suora selkä.",
@@ -1033,8 +1033,8 @@
 "Pojken tankar. Jag håller ett öga på bilen och på stjärnorna."
 ],
 [
-"Miun äiti. Se kuuli hevosen askeleista, mikä sitä vaivaa.",
-"Min mor. Hon hörde på hästens steg vad som fattades den."
+"Miun isä. Se kuuli hevosen askeleista, mikä sitä vaivaa.",
+"Min far. Han hörde på hästens steg vad som fattades den."
 ],
 [
 "No niin, ystävä. Kahvi jäi viimeks juomatta.",
@@ -1054,8 +1054,8 @@
 "Från oss går ingen gäst utan kaffe. Den lagen är äldre än Finlands lag.",
 "Gitarr. Far lärde mig tre ackord och sa: resten är längtan.",
 "Inte på gatan. Kom och hälsa på, så får du höra hela släkten sjunga.",
-"Min mor. Hon hörde på hästens steg vad som fattades den.",
-"Vissa hälsar, andra tittar på sina skor. Jag hälsar ändå. Så lärde mor mig."
+"Min far. Han hörde på hästens steg vad som fattades den.",
+"Vissa hälsar, andra tittar på sina skor. Jag hälsar ändå. Så lärde far mig."
 ]
 },
 "valtteri": {
@@ -1114,7 +1114,7 @@
 "namn": "Rainer",
 "alder": 46,
 "bakgrund": "Kaale, Feeliks yngre bror. Sadelmakare, gör seldon och lagar väskor och bälten åt hela byn. Gift, två döttrar: Mirja, 11, och Anneli, 9. Bär fars stövlar och farfars klocka, som går sju minuter efter.",
-"vill": "Att Mirja får stanna i sin klass och läsa vidare. Att sjunga mors sånger med Feeliks i jul.",
+"vill": "Att Mirja får stanna i sin klass och läsa vidare. Att sjunga släktens gamla sånger med Feeliks i jul.",
 "doljer": "Skolan vill flytta Mirja till hjälpklass fast hon läser bäst av alla. Och hans fingrar domnar, snart kan han inte sy läder.",
 "relationer": "Feeliks: äldre bror, låter honom prata av tacksamhet. Valtteri: brorson, har sett Göteborgsadressen på ett kuvert och väntar på att han berättar. Mirja och Anneli: stoltheten. Sanna: Annelis klasskamrat Eetu är hennes son. Raili: har lagt märke till hans händer.",
 "talstil": "Lågmäld. Väntar innan han svarar. Läser människor på steg, händer och skor. En bild per svar, aldrig två.",
@@ -1164,7 +1164,7 @@
 "Farfars klocka. Den går sju minuter efter. Jag lagar den inte, det är mina minuter.",
 "Jag gör seldon. Läder, nit och tålamod. Hästen märker direkt om något av det saknas.",
 "Kom i vår. Bra läder blir inte till i brådska.",
-"Jag sjunger när det finns skäl. Mors sånger är bäst. Man gråter i dem, och sedan äter man.",
+"Jag sjunger när det finns skäl. Släktens gamla sånger är bäst. Man gråter i dem, och sedan äter man.",
 "Två flickor. Den ena läser redan bättre än läraren, den andra pratar mer än Feeliks.",
 "Han bar mig på ryggen till skolan när snön gick till midjan. Därför låter jag honom prata.",
 "Det här är milt än. Vid fyrtiosex minus, då skriker träden."

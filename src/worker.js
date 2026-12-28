@@ -1,6 +1,6 @@
 // Nordic Life på Cloudflare Workers: spelet som vanliga filer, och en liten server mellan spelet och Gemini.
 // Nycklarna ligger bara i hemligheterna GEMINI_API_KEY och ELEVENLABS_API_KEY i Cloudflare. De skickas aldrig till webbläsaren.
-import { unity } from './unity.js';
+import { unity, lyssna } from './unity.js';
 const MAX_TECKEN = 24000, MAX_RADER = 30;
 const svar = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra } });
 const vila = new Map(); // modell -> tid då den får användas igen
@@ -125,7 +125,8 @@ export default {
   async fetch(req, env, ctx) {
     const vag = new URL(req.url).pathname;
     if (vag === '/api/health' || vag === '/api/npc') return api(req, env);
-    if (vag === '/api/unity/npc') return unity(req, env);
+    if (vag === '/api/unity/npc') return unity(req, env, ctx);
+    if (vag === '/api/unity/lyssna') return lyssna(req, env);
     if (vag === '/api/live') return live(req, env);
     if (vag === '/api/tal' || vag === '/api/effekt') return eleven(req, env, ctx);
     if (vag.startsWith('/api/')) return svar({ fel: 'Finns inte' }, 404);

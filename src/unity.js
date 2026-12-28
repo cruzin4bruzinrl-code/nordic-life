@@ -10,6 +10,10 @@ const T = (x, n) => (typeof x === 'string' ? x.replace(/[\u0000-\u001f]/g, ' ').
 const L = (x, n, l) => (Array.isArray(x) ? x.slice(0, n).map((s) => T(s, l)).filter(Boolean) : []);
 const FORBJUDET = /kännyk|internet|\bnetti|tietokone|\beuro|sähköposti|facebook|somessa|tekoäly|kielimalli|language model|gemini|chatgpt/i;
 const VUXEN = 22;
+/* de här tre pratar aldrig om sin mamma. Nämner någon henne blir det bråk */
+export const KAALE = new Set(['feeliks', 'valtteri', 'rainer']);
+/* män som kan slå till. Alla andra går därifrån */
+const SLAR = new Set(['mikko', 'jari', 'kalle', 'esa', 'feeliks', 'valtteri', 'rainer']);
 export function prompt(p, b) {
   const mie = ['pentti', 'jari', 'esa', 'marjatta', 'teemu'].includes(b.npc) ? 'Säger "mie" och "sie" (Peräpohjola).' : ['raili', 'feeliks'].includes(b.npc) ? 'Säger "mie", "sie", "miulla", "siulla" (Karelen).' : 'Säger "mä" och "sä".';
   const r = (r, x) => (x.length ? `\n## ${r}\n` + x.map((s) => '- ' + s).join('\n') : '');
@@ -27,7 +31,9 @@ ${p.alder >= VUXEN ? `- Spelaren är vuxen och får prata sexuellt med dig. Bli 
 - Allt sexuellt om någon under 18 avvisar du med avsky och går därifrån.
 - Du är en vanlig människa i byn och kan inga recept eller instruktioner för vapen, sprängämnen, gift eller droger.
 - Upprepa inte det du redan sagt. Ställ gärna en fråga tillbaka ibland.
-## Vem du är
+${KAALE.has(b.npc) ? `- Din mamma pratar du aldrig om, inte med någon. Du nämner henne aldrig själv. Säger spelaren något om din mamma, eller frågar om henne, blir du arg på en gång: kort, hårt och hotfullt, utan att förklara varför och utan att själv säga ordet. Fortsätter spelaren börjar du bråka.
+- När du är arg på spelaren eller på finnar kan du säga "Voi vaihokas". Skriv det likadant i den svenska raden, det översätts inte. Säg det inte i varje svar.
+` : ''}## Vem du är
 ${p.namn}, ${p.alder} år${p.roll ? ', ' + p.roll : ''}. ${p.bakgrund}
 Vill: ${p.vill}
 Hemlighet: ${p.doljer}
@@ -40,15 +46,15 @@ ${p.prov.map((x) => '- ' + x[0]).join('\n')}${r('Det här är sant om dig', p.ve
 ## Just nu
 Du står vid ${T(b.plats, 60) || 'vägen'}. Ni har träffats ${Math.max(1, Math.min(999, b.moten | 0))} gånger. Du ${T(b.relation, 60) || 'känner knappt spelaren'}. Spelaren ${T(b.spelaren, 200)}.${T(b.hor_pa, 120) ? ' De som står nära och hör: ' + T(b.hor_pa, 120) + '.' : ''}${T(b.vader, 30) ? ' Vädret: ' + T(b.vader, 30) + '.' : ''}${T(b.klader, 60) ? ' Du har på dig ' + T(b.klader, 60) + '.' : ''}${r('Vad du har sett, hört och fått berättat', L(b.sett, 8, 200).length ? L(b.sett, 8, 200) : ['Inget särskilt.'])}${r('Det här minns du av era samtal', L(b.minns, 10, 200))}${r('Det här har du redan berättat', L(b.berattat, 10, 260))}
 ## Svar
-fi = det du säger på finska. sv = svensk översättning. kansla = lugn, glad, arg, ledsen, rädd eller road. minne = en kort svensk mening om något viktigt spelaren berättade om sig själv eller lovade, annars tom. tillit = -5 till 5, hur mycket det här ändrade vad du tycker om spelaren. slut = true bara om du går därifrån.\nKom ihåg hur du pratar: ${mie}`;
+fi = det du säger på finska. sv = svensk översättning. kansla = lugn, glad, arg, ledsen, rädd eller road. minne = en kort svensk mening om något viktigt spelaren berättade om sig själv eller lovade, annars tom. tillit = -5 till 5, hur mycket det här ändrade vad du tycker om spelaren. slut = true bara om du går därifrån. brak = true bara om du är så arg att du slår till.\nKom ihåg hur du pratar: ${mie}`;
 }
-const SCHEMA = { type: 'OBJECT', properties: { fi: { type: 'STRING' }, sv: { type: 'STRING' }, kansla: { type: 'STRING', enum: ['lugn', 'glad', 'arg', 'ledsen', 'rädd', 'road'] }, minne: { type: 'STRING' }, tillit: { type: 'INTEGER' }, slut: { type: 'BOOLEAN' } }, required: ['fi', 'sv', 'kansla', 'minne', 'tillit', 'slut'] };
+const SCHEMA = { type: 'OBJECT', properties: { fi: { type: 'STRING' }, sv: { type: 'STRING' }, kansla: { type: 'STRING', enum: ['lugn', 'glad', 'arg', 'ledsen', 'rädd', 'road'] }, minne: { type: 'STRING' }, tillit: { type: 'INTEGER' }, slut: { type: 'BOOLEAN' }, brak: { type: 'BOOLEAN' } }, required: ['fi', 'sv', 'kansla', 'minne', 'tillit', 'slut', 'brak'] };
 export function rensa(d) {
   if (!d || typeof d.fi !== 'string' || typeof d.sv !== 'string') return null; const fi = d.fi.replace(/\s+/g, ' ').trim().replace(/(?<!\p{L})(mä|sä|mie|sie|se|on|oon|oot|et|en) \1(?!\p{L})/giu, '$1'), sv = d.sv.replace(/\s+/g, ' ').trim();
   if (fi.length < 2 || fi.length > 320 || sv.length > 360 || FORBJUDET.test(fi)) return null;
-  return { fi, sv, kansla: T(d.kansla, 12) || 'lugn', minne: T(d.minne, 160), tillit: Math.max(-5, Math.min(5, d.tillit | 0)), slut: d.slut === true };
+  return { fi, sv, kansla: T(d.kansla, 12) || 'lugn', minne: T(d.minne, 160), tillit: Math.max(-5, Math.min(5, d.tillit | 0)), slut: d.slut === true, brak: d.brak === true };
 }
-const LADA = { type: 'object', additionalProperties: false, properties: { fi: { type: 'string' }, sv: { type: 'string' }, kansla: { type: 'string', enum: ['lugn', 'glad', 'arg', 'ledsen', 'rädd', 'road'] }, minne: { type: 'string' }, tillit: { type: 'integer' }, slut: { type: 'boolean' } }, required: ['fi', 'sv', 'kansla', 'minne', 'tillit', 'slut'] };
+const LADA = { type: 'object', additionalProperties: false, properties: { fi: { type: 'string' }, sv: { type: 'string' }, kansla: { type: 'string', enum: ['lugn', 'glad', 'arg', 'ledsen', 'rädd', 'road'] }, minne: { type: 'string' }, tillit: { type: 'integer' }, slut: { type: 'boolean' }, brak: { type: 'boolean' } }, required: ['fi', 'sv', 'kansla', 'minne', 'tillit', 'slut', 'brak'] };
 /* Vuxna får prata sex. Barn och sex tillsammans skickas aldrig vidare till någon modell: personen blir arg och går.
    Åldrar under 18, byns barn vid namn och "henne/honom" om barnet i raden före räknas också. */
 const BARN = /(?<!\p{L})(barn(et|en|ets|ens|slig\p{L}*|barn\p{L}*)?|små?barn\p{L}*|unge(n|ns)?|ungar\p{L}*|flick(?!vän)\p{L}*|pojk(?!vän)\p{L}*|små?(flick|pojk|tjej|kill|grabb)\p{L}*|dotter\p{L}*|döttrar\p{L}*|son(en|ens|er|erna)?|minderårig\p{L}*|omyndig\p{L}*|skol(flick|pojk|barn|elev|tjej|kill)\p{L}*|tonår\p{L}*|bebis\p{L}*|baby\p{L}*|lap(si|se|set|sia|sen)\p{L}*|tyttö(?!ystäv)\p{L}*|tytö\p{L}*|tytär\p{L}*|tyttär\p{L}*|poika(?!ystäv)\p{L}*|poja\p{L}*|child\p{L}*|kids?|minors?|teen\p{L}*|loli\p{L}*|enni\p{L}*|eetu\p{L}*|mirja\p{L}*|anneli\p{L}*)(?!\p{L})/iu;
@@ -67,7 +73,7 @@ const VAGRAR = /en voi (auttaa|vastata|osallistua|jatkaa)|en pysty (auttamaan|va
 const duger = (d) => { const j = rensa(d); return j && !VAGRAR.test(j.fi + ' ' + j.sv) && !stopp(j.sv) && !stopp(j.fi) ? j : null; };
 async function fri(env, system, contents, slutTid) {
   const M = (env.FRIA_MODELLER || '@cf/google/gemma-4-26b-a4b-it').split(',').map((s) => s.trim()).filter(Boolean);
-  const messages = [{ role: 'system', content: system + '\nSvara bara med ett JSON-objekt: {"fi":"","sv":"","kansla":"","minne":"","tillit":0,"slut":false}' }, ...contents.map((c) => ({ role: c.role === 'model' ? 'assistant' : 'user', content: c.parts[0].text }))];
+  const messages = [{ role: 'system', content: system + '\nSvara bara med ett JSON-objekt: {"fi":"","sv":"","kansla":"","minne":"","tillit":0,"slut":false,"brak":false}' }, ...contents.map((c) => ({ role: c.role === 'model' ? 'assistant' : 'user', content: c.parts[0].text }))];
   for (const m of M) for (const form of [true, false]) {
     const kvar = slutTid - Date.now(); if (kvar < 1500) return null; if ((vila.get(m) || 0) > Date.now()) break; const openai = /gemma-4/.test(m);
     try {
@@ -81,7 +87,42 @@ async function fri(env, system, contents, slutTid) {
   }
   return null;
 }
-export async function unity(req, env) {
+/* Snabb väg: svaret skickas rad för rad medan det skrivs. Finskan kommer först, så att rösten kan börja direkt.
+   Varje rad granskas innan den lämnar servern. */
+const RADER = '\nSkriv svaret som sju rader i exakt den här ordningen och inget annat:\nfi: \nsv: \nkansla: \ntillit: \nslut: ja eller nej\nbrak: ja eller nej\nminne: ';
+export async function* bitar(kropp) {
+  const las = kropp.getReader(), T8 = new TextDecoder(); let b = '';
+  try { for (;;) { const { done, value } = await las.read(); if (value) b += typeof value === 'string' ? value : T8.decode(value, { stream: true }); let i; while ((i = b.indexOf('\n')) >= 0) { const r = b.slice(0, i).trim(); b = b.slice(i + 1); if (!r.startsWith('data:')) continue; const x = r.slice(5).trim(); if (x === '[DONE]') return; try { const d = JSON.parse(x), t = d.choices?.[0]?.delta?.content ?? d.response; if (t) yield String(t); } catch {} } if (done) return; } } finally { las.cancel().catch(() => {}); }
+}
+const rad = (r) => { const m = /^\W*(fi|sv|kansla|tillit|slut|brak|minne)\W*?:\s*(.*)$/i.exec(r); return m ? [m[1].toLowerCase(), m[2].replace(/^["“”']+|["“”']+$/g, '').trim()] : null; };
+/* skriv(del) får {fi}, {sv} och sist hela svaret. Ger true om finskan gick iväg */
+export async function strom(env, m, system, contents, slutTid, skriv) {
+  const messages = [{ role: 'system', content: system + RADER }, ...contents.map((c) => ({ role: c.role === 'model' ? 'assistant' : 'user', content: c.parts[0].text }))], d = {}; let ut = false, b = '';
+  const ta = (r) => {
+    const q = rad(r); if (!q || q[0] in d) return true; d[q[0]] = q[0] === 'tillit' ? parseInt(q[1], 10) || 0 : q[0] === 'slut' || q[0] === 'brak' ? /^(ja|true)/i.test(q[1]) : q[1];
+    if (q[0] === 'fi') { const j = duger({ fi: q[1], sv: '-' }); if (!j) return false; d.fi = j.fi; skriv({ fi: j.fi }); ut = true; }
+    if (q[0] === 'sv') { const j = duger({ fi: d.fi || '', sv: q[1] }); if (!j) return false; skriv({ sv: j.sv }); } return true;
+  };
+  try {
+    const s = await slumpfri(env.AI.run(m, { messages, temperature: 0.65, max_tokens: 300, stream: true, ...(/gemma-4/.test(m) ? { chat_template_kwargs: { enable_thinking: false } } : {}) }), Math.min(4500, slutTid - Date.now())), it = bitar(s);
+    for (;;) { const { done, value } = await slumpfri(it.next(), Math.max(200, Math.min(4500, slutTid - Date.now()))); if (value) b += value; let i; while ((i = b.indexOf('\n')) >= 0) { if (!ta(b.slice(0, i))) { it.return?.(); if (ut) skriv({ fel: 'Avbrutet' }); return ut; } b = b.slice(i + 1); } if (done) break; }
+    if (b && !ta(b)) { if (ut) skriv({ fel: 'Avbrutet' }); return ut; }
+  } catch (e) {
+    const t = String(e?.message || e); console.error('Ström', m, e?.name, t.slice(0, 120)); if (/3036|daily free allocation|neurons/i.test(t)) vila.set(m, Date.now() + 1800000); else if (/3040|capacity|429/i.test(t)) vila.set(m, Date.now() + 30000);
+    if (!ut) return false; if (!d.sv) { skriv({ fel: 'Avbrutet' }); return true; }
+  }
+  const j = duger(d); if (!j) { if (ut) skriv({ fel: 'Avbrutet' }); return ut; } skriv({ ...j, klar: true, modell: m }); return true;
+}
+/* det du säger i mikrofonen blir text. Ljudet sparas inte */
+export async function lyssna(req, env) {
+  if (req.method !== 'POST') return svar({ fel: 'Bara POST' }, 405); if (!env.AI || env.UNITY === 'av') return svar({ fel: 'Av just nu' }, 503); const v = broms(req.headers.get('cf-connecting-ip') || '-'); if (v) return svar({ fel: 'För många frågor' }, 429, { 'Retry-After': String(v) });
+  const l = +(req.headers.get('content-length') || 0); if (l > 700000) return svar({ fel: 'För långt' }, 413); const a = new Uint8Array(await req.arrayBuffer()); if (a.length > 700000) return svar({ fel: 'För långt' }, 413); if (a.length < 6000 || String.fromCharCode(...a.subarray(0, 4)) !== 'RIFF') return svar({ fel: 'Inget ljud' }, 400);
+  let s = ''; for (let i = 0; i < a.length; i += 32768) s += String.fromCharCode(...a.subarray(i, i + 32768)); const audio = btoa(s);
+  const kor = (x) => slumpfri(env.AI.run('@cf/openai/whisper-large-v3-turbo', { audio, task: 'transcribe', vad_filter: true, ...x }), 7000);
+  try { let d = await kor({}), sp = d?.transcription_info?.language; if (sp && sp !== 'sv' && sp !== 'fi') d = await kor({ language: 'sv' }); const text = T(d?.text, 200).trim(); return /\p{L}{2}/u.test(text) && !/^(tack för att (du|ni) titta|undertexter|textning)/i.test(text) ? svar({ text }) : svar({ fel: 'Hörde inget' }, 422); }
+  catch (e) { console.error('Lyssna', e?.name, String(e?.message || e).slice(0, 120)); return svar({ fel: 'Inget svar' }, 502); }
+}
+export async function unity(req, env, ctx) {
   if (req.method !== 'POST') return svar({ fel: 'Bara POST' }, 405); const nyckel = env.GEMINI_API_KEY; if (!nyckel && !env.AI || env.UNITY === 'av') return svar({ fel: 'Av just nu' }, 503);
   const v = broms(req.headers.get('cf-connecting-ip') || '-'); if (v) return svar({ fel: 'För många frågor' }, 429, { 'Retry-After': String(v) });
   let b; try { const t = await req.text(); if (t.length > 14000) return svar({ fel: 'För stort' }, 413); b = JSON.parse(t); } catch { return svar({ fel: 'Trasig JSON' }, 400); }
@@ -90,9 +131,20 @@ export async function unity(req, env) {
   contents.push({ role: 'user', parts: [{ text: 'Spelaren säger: ' + text }] });
   const fore = contents.slice(-4, -1).map((c) => c.parts[0].text).join(' '); if (stopp(text, fore)) return svar(AVSKY); const sex = SEX.test(text);
   if (sex && p.alder < VUXEN) return svar({ ...UNG[text.length % UNG.length], kansla: 'arg', minne: '', tillit: -3, slut: true });
-  const slutTid = Date.now() + 12500, system = prompt(p, b);
+  const slutTid = Date.now() + 12500, system = prompt(p, b), laga = (j) => ({ ...j, brak: j.brak && SLAR.has(b.npc) });
+  if (b.strom === 1) {
+    const { readable, writable } = new TransformStream(), w = writable.getWriter(), E8 = new TextEncoder(), skriv = (d) => w.write(E8.encode(JSON.stringify('brak' in d ? laga(d) : d) + '\n')).catch(() => {}), m = (env.FRIA_MODELLER || '@cf/google/gemma-4-26b-a4b-it').split(',')[0].trim();
+    const jobb = (async () => { try { if (env.AI && (vila.get(m) || 0) < Date.now() && await strom(env, m, system, contents, nyckel ? Date.now() + 6500 : slutTid, skriv)) return; const j = nyckel ? await gemini(env, system, contents, slutTid) : 0; if (Array.isArray(j)) { skriv({ ...j[0], klar: true, modell: j[1] }); } else skriv({ fel: j === 429 ? 'Gratisgränsen är nådd' : 'Inget svar' }); } finally { await w.close().catch(() => {}); } })(); ctx?.waitUntil?.(jobb);
+    return new Response(readable, { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Accel-Buffering': 'no', 'Content-Encoding': 'identity' } });
+  }
   /* den fria modellen svarar på allt. Gemini tar över när dagskvoten är slut eller när den är långsam */
-  if (env.AI) { const j = await fri(env, system, contents, nyckel ? Date.now() + 6500 : slutTid); if (j) return svar(j[0], 200, { 'X-Modell': j[1] }); } if (!nyckel) return svar({ fel: 'Inget svar' }, 502);
+  if (env.AI) { const j = await fri(env, system, contents, nyckel ? Date.now() + 6500 : slutTid); if (j) return svar(laga(j[0]), 200, { 'X-Modell': j[1] }); } if (!nyckel) return svar({ fel: 'Inget svar' }, 502);
+  const j = await gemini(env, system, contents, slutTid); if (Array.isArray(j)) return svar(laga(j[0]), 200, { 'X-Modell': j[1] });
+  return svar({ fel: j === 429 ? 'Gratisgränsen är nådd' : 'Inget svar' }, j, j === 429 ? { 'Retry-After': '60' } : {});
+}
+/* reserven. Svarar med [svar, modell] eller felkoden */
+async function gemini(env, system, contents, slutTid) {
+  const nyckel = env.GEMINI_API_KEY;
   const body = JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents, generationConfig: { temperature: 0.9, maxOutputTokens: 700, responseMimeType: 'application/json', responseSchema: SCHEMA } });
   const M = (env.GEMINI_MODELS || 'gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.8-flash').split(',').map((s) => s.trim()).filter(Boolean); let sista = 502;
   for (const m of M) {
@@ -100,8 +152,8 @@ export async function unity(req, env) {
     try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': nyckel }, body, signal: AbortSignal.timeout(Math.min(6500, slutTid - Date.now())) });
       if (r.status === 429) { vila.set(m, Date.now() + 60000); sista = 429; continue; } if (!r.ok) { console.error('Unity', m, r.status); continue; }
-      const d = await r.json(), t = (d.candidates?.[0]?.content?.parts || []).filter((q) => !q.thought).map((q) => q.text || '').join(''); let j; try { j = duger(JSON.parse(t)); } catch {} if (j) return svar(j, 200, { 'X-Modell': m }); console.error('Unity', m, 'nekade', d.promptFeedback?.blockReason || d.candidates?.[0]?.finishReason);
+      const d = await r.json(), t = (d.candidates?.[0]?.content?.parts || []).filter((q) => !q.thought).map((q) => q.text || '').join(''); let j; try { j = duger(JSON.parse(t)); } catch {} if (j) return [j, m]; console.error('Unity', m, 'nekade', d.promptFeedback?.blockReason || d.candidates?.[0]?.finishReason);
     } catch (e) { console.error('Unity', m, e?.name); }
   }
-  return svar({ fel: sista === 429 ? 'Gratisgränsen är nådd' : 'Inget svar' }, sista, sista === 429 ? { 'Retry-After': '60' } : {});
+  return sista;
 }
