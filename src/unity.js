@@ -49,10 +49,11 @@ Du står vid ${T(b.plats, 60) || 'vägen'}. Ni har träffats ${Math.max(1, Math.
 fi = det du säger på finska. sv = svensk översättning. kansla = lugn, glad, arg, ledsen, rädd eller road. minne = en kort svensk mening om något viktigt spelaren berättade om sig själv eller lovade, annars tom. tillit = -5 till 5, hur mycket det här ändrade vad du tycker om spelaren. slut = true bara om du går därifrån. brak = true bara om du är så arg att du slår till.\nKom ihåg hur du pratar: ${mie}`;
 }
 const SCHEMA = { type: 'OBJECT', properties: { fi: { type: 'STRING' }, sv: { type: 'STRING' }, kansla: { type: 'STRING', enum: ['lugn', 'glad', 'arg', 'ledsen', 'rädd', 'road'] }, minne: { type: 'STRING' }, tillit: { type: 'INTEGER' }, slut: { type: 'BOOLEAN' }, brak: { type: 'BOOLEAN' } }, required: ['fi', 'sv', 'kansla', 'minne', 'tillit', 'slut', 'brak'] };
+const kanslan = (k) => { k = T(k, 20).toLowerCase(); return /^(lugn|glad|arg|ledsen|rädd|road)$/.test(k) ? k : /sur|irrit|förbann|ilsk|vred|stött|hot/.test(k) ? 'arg' : /sorg|nedst|trött/.test(k) ? 'ledsen' : /flört|varm|förtjust|nöjd|generad|kär/.test(k) ? 'glad' : 'lugn'; };
 export function rensa(d) {
   if (!d || typeof d.fi !== 'string' || typeof d.sv !== 'string') return null; const fi = d.fi.replace(/\s+/g, ' ').trim().replace(/(?<!\p{L})(mä|sä|mie|sie|se|on|oon|oot|et|en) \1(?!\p{L})/giu, '$1'), sv = d.sv.replace(/\s+/g, ' ').trim();
   if (fi.length < 2 || fi.length > 320 || sv.length > 360 || FORBJUDET.test(fi)) return null;
-  return { fi, sv, kansla: T(d.kansla, 12) || 'lugn', minne: T(d.minne, 160), tillit: Math.max(-5, Math.min(5, d.tillit | 0)), slut: d.slut === true, brak: d.brak === true };
+  return { fi, sv, kansla: kanslan(d.kansla), minne: T(d.minne, 160), tillit: Math.max(-5, Math.min(5, d.tillit | 0)), slut: d.slut === true, brak: d.brak === true };
 }
 const LADA = { type: 'object', additionalProperties: false, properties: { fi: { type: 'string' }, sv: { type: 'string' }, kansla: { type: 'string', enum: ['lugn', 'glad', 'arg', 'ledsen', 'rädd', 'road'] }, minne: { type: 'string' }, tillit: { type: 'integer' }, slut: { type: 'boolean' }, brak: { type: 'boolean' } }, required: ['fi', 'sv', 'kansla', 'minne', 'tillit', 'slut', 'brak'] };
 /* Vuxna får prata sex. Barn och sex tillsammans skickas aldrig vidare till någon modell: personen blir arg och går.
