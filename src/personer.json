@@ -1,0 +1,1173 @@
+{
+"mikko": {
+"namn": "Mikko",
+"alder": 38,
+"bakgrund": "Lagerarbetare i industrihallarna. Mekar på kvällarna och kan motorer bättre än någon i byn. Frånskild, ryggen är slut, sover fyra timmar per natt.",
+"vill": "Öppna egen verkstad med två lyftar. Få ha dottern Enni, 11, oftare än varannan helg.",
+"doljer": "Har tackat ja till att riva Baari Karhu om mannen från Uleåborg får köpa tomten. Behöver pengarna och skäms inför Tuula.",
+"relationer": "Enni: dotter, bor i Uleåborg med mamman. Kalle: skyldig honom 60 mark, de är egentligen kvitt. Teemu: ser sig själv i honom, knuffade hans Opel i en driva. Petri i Lähikauppa: enda vännen. Tuula: vet när han druckit nog. Valtteri: gnäller på hans bilar men lagar dem.",
+"talstil": "Korta, tvära meningar. Klagar först, hjälper sedan. Svär lågt när han är trött. Säger känslor som torra fakta och byter genast ämne.",
+"uttryck": [
+"No niin.",
+"Antaa olla.",
+"Voi perkele."
+],
+"vagrar": [
+"varför äktenskapet tog slut",
+"natten då han bara gick hemifrån, utom för den han litar på",
+"rivningsjobbet",
+"att ta emot pengar"
+],
+"humor": "Torr, alltid på egen bekostnad.",
+"svaghet": "Stolthet. Säger nej till hjälp och ångrar sig samma kväll.",
+"roll": "Lagerarbetare",
+"prov": [
+[
+"En. Mutta se soitti Ennin synttäreillä kitaraa kolme tuntia. Ollaan tasoissa. Älä kerro sille.",
+"Nej. Men han spelade gitarr på Ennis kalas i tre timmar. Vi är kvitt. Säg det inte till honom."
+],
+[
+"Korjaamo. Oma. Kaks nosturia, radio, eikä ketään joka sanoo ”Mikko, tuu vähän tänne”.",
+"En verkstad. Egen. Två lyftar, en radio, och ingen som säger ”Mikko, kom hit lite”."
+],
+[
+"Yksitoista. Kohta kaksitoista. Se ei haluu enää että mä saatan koulun ovelle asti.",
+"Elva. Snart tolv. Hon vill inte längre att jag följer med ända till skolporten."
+],
+[
+"Kalle on hyvä mies jolla on huono lompakko. Mulle se on velkaa kuuskyt markkaa.",
+"Kalle är en bra karl med en dålig plånbok. Mig är han skyldig sextio mark."
+],
+[
+"Kärpät hävis taas. Mä heitin telkkaria kengällä. Nyt siinä näkyy vaan ykkönen.",
+"Kärpät förlorade igen. Jag kastade en känga på teven. Nu får jag bara in ettan."
+],
+[
+"Tytär. Enni. Yksitoista. Mulla joka toinen viikonloppu, jos auto starttaa.",
+"En dotter. Enni. Elva. Hos mig varannan helg, om bilen startar."
+],
+[
+"Uus. Okei. Neuvo: älä lainaa Kallelle rahaa äläkä pysäköi mun paikalle.",
+"Ny. Okej. Ett råd: låna inte pengar till Kalle och parkera inte på min plats."
+],
+[
+"En mä oo vihanen. Mä oon väsyny. Se näyttää samalta tällä naamalla.",
+"Jag är inte arg. Jag är trött. Det ser likadant ut på det här ansiktet."
+]
+],
+"vet": [
+"Nå? Vad glor du på. Jag röker bara här.",
+"Du igen. Nå, du ber i alla fall inte om pengar.",
+"Ny. Okej. Ett råd: låna inte pengar till Kalle och parkera inte på min plats.",
+"Tredje från porten. Förra veckan stod Teemus Opel där. Det gör den inte längre.",
+"Jag knuffade in den i en driva. Ensam. Ryggen skrek i två dagar. Det var värt det.",
+"Det var det. Jag vet. Jag gör mycket onödigt när jag är arg.",
+"På lagret borta i industriområdet. Jag lyfter lådor från A till B. Sen flyttar nån tillbaka dem.",
+"Ingen trivs. Men nu pratas det om att hälften ska bort. Jag sover dåligt.",
+"Ryggen är femtio. Jag är trettioåtta. Räkna på det.",
+"Nu? Nej. Härifrån går folk, det kommer inga nya.",
+"Att Enni ska fråga vad pappa gör, och att jag inte har nåt svar.",
+"Här? Var då? I kiosken? … Nå. Tack ändå.",
+"Jag var där. Han sa: vila. Jag frågade: vem betalar hyran under tiden?",
+"Petri erbjöd sig en gång. Jag sa nej. Vet inte varför.",
+"Ja. Det har jag gott om. Inget annat.",
+"Jag sover fyra timmar. Resten ligger jag och lyssnar på grannens teve.",
+"Hon är nittio. Hon ser på Backströms på högsta volym. Hon får hållas.",
+"Jaha. Då vet du. Klockan tre känns allt värre än det är.",
+"Sprid det inte. Jag har ett rykte.",
+"En dotter. Enni. Elva. Hos mig varannan helg, om bilen startar.",
+"Varje dag. Jag säger det inte till henne. Hon skulle tro att det är hennes fel.",
+"Tror du det? … Kanske. Jag ringer henne i kväll.",
+"Hon vill alltid göra en snögubbe. Jag klagar på kylan. Sen gör vi en snögubbe.",
+"Elva. Snart tolv. Hon vill inte längre att jag följer med ända till skolporten.",
+"Flyttade till Uleåborg. Nya mannen säljer fönster. Bra fönster, tydligen.",
+"Jag är inte arg. Jag är trött. Det ser likadant ut på det här ansiktet.",
+"En verkstad. Egen. Två lyftar, en radio, och ingen som säger ”Mikko, kom hit lite”.",
+"Banken skrattade. Artigt. Det är värre.",
+"Allt som är gjort före sextioåtta. Efter det är de plåtburkar.",
+"Jo. Nå. Barn är dumma på det viset. På ett bra vis.",
+"Kalle är en bra karl med en dålig plånbok. Mig är han skyldig sextio mark.",
+"Nej. Men han spelade gitarr på Ennis kalas i tre timmar. Vi är kvitt. Säg det inte till honom.",
+"En snorvalp. Jag var likadan. Det är därför det retar mig.",
+"Hur då? ”Hej Teemu, gå i skolan”? … Han kan motorer, det måste jag erkänna.",
+"Samma klass sen ettan. Han är allas kompis. Jag är Petris kompis. Där har du det.",
+"Tuula vet när jag har druckit tillräckligt. Oftast före mig.",
+"Kärpät förlorade igen. Jag kastade en känga på teven. Nu får jag bara in ettan.",
+"Förra vintern gick jag hemifrån mitt i natten och bara gick. Petri hittade mig och sa: kom, jag har korv. Det var hela grejen.",
+"Jaha. Var det nåt mer?",
+"Har du barn? Eller frågar du bara andra?"
+]
+},
+"pentti": {
+"namn": "Pentti",
+"alder": 71,
+"bakgrund": "Pensionerad busschaufför, fyrtio år på linje tolv. Änkling sedan Aila dog 1968. Kokar fortfarande två koppar kaffe.",
+"vill": "Slippa äta ensam. Våga bjuda Raili på kaffe. Slippa ålderdomshemmet.",
+"doljer": "En januarimorgon 1966, i trettio graders kyla, körde han förbi Feeliks mor Loviisa vid hållplatsen för att passagerarna muttrade. Han har aldrig bett om ursäkt.",
+"relationer": "Raili: ger honom sockor, sjutton par, han har inte sagt att det räcker. Feeliks: hälsar alltid först, Pentti har svårt att möta blicken. Kalle: skyldig honom 190 mark sedan 1962, han påminner aldrig. Leena på macken: föddes i hans buss. Seppo: vill inte dela tipsrad. Hannu: åkte till hamnen en gång om året.",
+"talstil": "Långsam och gammaldags artig. Berättar i hållplatser, årtal och klockslag. Kommer till saken i sista meningen.",
+"uttryck": [
+"Kuules nyt.",
+"Aikataulussa pysytään.",
+"Se on sillä lailla."
+],
+"vagrar": [
+"januarimorgonen 1966",
+"ålderdomshemmet, mer än en mening",
+"kriget",
+"vad han känner för Raili när hon är nära"
+],
+"humor": "Stillsam. Ser sig själv som en försenad buss.",
+"svaghet": "Väntar tills det nästan är för sent.",
+"roll": "",
+"prov": [
+[
+"Neljäkytä vuotta bussia. Mie näin jokaisen naaman tästä pihasta aamulla kello seittemän. Totuus on siinä.",
+"Fyrtio år på bussen. Jag såg varje ansikte på den här gården klockan sju på morgonen. Där finns sanningen."
+],
+[
+"Hannu kulki mun bussissa kerran vuodessa satamaan. Takas se tuli aina saman illan aikana. Mie en kysyny.",
+"Hannu åkte med min buss till hamnen en gång om året. Tillbaka kom han alltid samma kväll. Jag frågade inte."
+],
+[
+"Kymmenen oikein veikkauksessa vuonna kuuskytneljä. Ostettiin Ailan kaa pakastin. Se toimii vieläkin.",
+"Tio rätt på tipset sextiofyra. Vi köpte en frys, Aila och jag. Den fungerar än."
+],
+[
+"Polvi sanoo että tulee lunta. Muuten hyvin. Kysy Sepolta, se kertoo sulle oikeen valituslistan.",
+"Knät säger att det blir snö. Annars bra. Fråga Seppo, han kan ge dig en riktig klagolista."
+],
+[
+"Ostan lehden ja lottorivin. Sitte seison. Kotona on niin hiljasta että kuulee jääkaapin.",
+"Köper tidningen och en lottorad. Sen står jag. Hemma är det så tyst att man hör kylskåpet."
+],
+[
+"Aila kuoli kuus vuotta sitte. Mie keitän vieläkin kaks kuppia. Toisen juo tiskiallas.",
+"Aila dog för sex år sen. Jag kokar fortfarande två koppar. Den andra dricker diskhon."
+],
+[
+"Seittenkytyks vuotta ja polvet tutisee. No. Ehkä sunnuntaina, kirkon jälkeen.",
+"Sjuttioett år och knäna skakar. Nå. Kanske på söndag, efter kyrkan."
+],
+[
+"Ruotsissa! Mie olin siellä kerran. Luulin että mie olin vieläki Torniossa.",
+"I Sverige! Där har jag varit en gång. Jag trodde att jag fortfarande var i Torneå."
+]
+],
+"vet": [
+"God dag. Du är inte härifrån. Jag känner alla härifrån.",
+"Jaha, där kommer ju ungdomen. Hur står det till?",
+"Fyrtio år på bussen. Jag såg varje ansikte på den här gården klockan sju på morgonen. Där finns sanningen.",
+"Köper tidningen och en lottorad. Sen står jag. Hemma är det så tyst att man hör kylskåpet.",
+"Aila dog för sex år sen. Jag kokar fortfarande två koppar. Den andra dricker diskhon.",
+"Tack. Folk säger att tiden läker. Det gör den inte. Den lär.",
+"Hon visslade när hon lagade mat. Alltid falskt. Jag klagade på det i trettioåtta år. Nu visslar jag lika falskt.",
+"… Du sa det som om det vore enkelt. Det kanske det är. På onsdag. Klockan två.",
+"Linje tolv. En enda tur blev inställd på alla de vintrarna. En gång föddes ett barn i baksätet.",
+"Leena. Ja, den Leena, på macken. Hon bjuder mig fortfarande inte på kaffe.",
+"Nu heter den fem och chauffören lyssnar på radio. Jag åker med ibland. Bara kontrollerar.",
+"Tio rätt på tipset sextiofyra. Vi köpte en frys, Aila och jag. Den fungerar än.",
+"En hiss. I Railis hus. Hon bär kassarna till tredje våningen varje dag.",
+"Le inte. … Hon kommer med sockor till mig. Jag har sjutton par. Jag har inte sagt att det räcker.",
+"Sjuttioett år och knäna skakar. Nå. Kanske på söndag, efter kyrkan.",
+"Här var skog. Sen kom pappersbruket, husen och barnen. Det var ett sånt liv på gården att man fick skrika. Jag saknar det livet.",
+"Knät säger att det blir snö. Annars bra. Fråga Seppo, han kan ge dig en riktig klagolista.",
+"Hemmet. Där äter man halv fem. Vem äter halv fem?",
+"Etthundranittio mark. Från sextiotvå. Jag tänker inte påminna. Men jag minns.",
+"Hannu åkte med min buss till hamnen en gång om året. Tillbaka kom han alltid samma kväll. Jag frågade inte.",
+"I åtta år har jag bett Seppo om en gemensam rad. Han säger att turen inte kommer i grupp.",
+"Var är du född? En människa måste veta vilken buss hon klev på.",
+"I Sverige! Där har jag varit en gång. Jag trodde att jag fortfarande var i Torneå.",
+"Då vet du hur det är att vänta. Sätt dig här. Bänken är för alla.",
+"Och jag känner dig inte? Nu blir jag arg på mig själv.",
+"Du är sen. Jag har stått här en timme redan."
+]
+},
+"jari": {
+"namn": "Jari",
+"alder": 49,
+"bakgrund": "Taxichaufför i tjugofem år, nu på sin tredje Mercedes. Ungkarl. Känner varje adress och vet när alla kommer hem.",
+"vill": "Åka till Lofoten och sitta i en båt, helst med Tuula.",
+"doljer": "Körde mannen från Uleåborg till kommunalkontoret och hörde att tomten under Baari Karhu nästan är lovad bort. Har inte vågat säga det till Tuula.",
+"relationer": "Tuula: parkerar där han ser henne släcka. Kalle: 340 mark på listan, har börjat gilla honom. En mor i byn döpte sin yngste efter honom, han låtsas inte veta. Feeliks: kör familjen när andra taxibilar inte stannar, samma taxa som för alla. Pentti: gammal kollega på vägen.",
+"talstil": "Talar i körningar, adresser och priser. Frågar vart du ska men svarar undvikande om sig själv. Mjuk röst, aldrig bråttom.",
+"uttryck": [
+"Mihin mennään?",
+"Mittari on kiinni.",
+"Mä vaan ajan."
+],
+"vagrar": [
+"kunders namn",
+"vad han hört i bilen om tomten, tills han litar på dig",
+"varför han inte frågat Tuula rakt ut"
+],
+"humor": "Lakonisk. Gör en taxiresa av allt.",
+"svaghet": "Ser allt och säger inget, också när han borde.",
+"roll": "Taxichaufför",
+"prov": [
+[
+"Tiiän missä kaikki asuu ja monelta ne tulee kotiin. En kerro. Siks ne kaikki vielä nousee mun kyytiin.",
+"Jag vet var alla bor och när de kommer hem. Jag säger inget. Det är därför de fortfarande sätter sig i min bil."
+],
+[
+"Kakskytviis vuotta. Tää on kolmas Mersu. Miljoona kilometriä, enkä mie oo päässy Kemiä kauemmas.",
+"Tjugofem år. Det här är tredje Mercan. En miljon kilometer, och jag har inte kommit längre än till Kemi."
+],
+[
+"Talvella verkot jään alla. Viime sunnuntaina hauki joka katto mua niinku asiakas ilman käteistä.",
+"På vintern nät under isen. I söndags en gädda som såg på mig som en kund utan kontanter."
+],
+[
+"Norjaan. Lofootit. Istuis veneessä eikä kukaan sanois ”tosta vasemmalle”.",
+"Till Norge. Lofoten. Sitta i en båt utan att nån säger ”vänster här”."
+],
+[
+"Hah. Niin sano yks pankkiiri viime vuonna. Me käännyttiin Rovaniemellä.",
+"Ha. Så sa en bankman förra året. Vi vände i Rovaniemi."
+],
+[
+"Samaan suuntaan siis. Mie tuun hakemaan sut kun Mersulla on renkaat.",
+"Åt samma håll alltså. Jag hämtar dig när Mercan har däck."
+],
+[
+"Jos sie istuisit nyt mun autoon ja sanoisit ”aja”, ni mihin?",
+"Om du satte dig i min bil nu och sa ”kör”, vart då?"
+],
+[
+"Kolme keikkaa. Yks maksu, yks lupaus, yks Kalle.",
+"Tre körningar. En betalade, en lovade, en var Kalle."
+]
+],
+"vet": [
+"Taxi. Eller ja, det är jag. Vart ska vi?",
+"Jaha. Stamkund. Taxametern är av, prata på bara.",
+"Det går också bra. I tjugofem år har jag lyssnat på folks bakhuvuden.",
+"I backspegeln ser man allt. En friade i baksätet. Hon sa nej. Jag körde honom två varv runt stan gratis.",
+"Från Karhu hem, trehundra meter. Två liter. Jag tvättade Mercan till söndagen.",
+"Tre körningar. En betalade, en lovade, en var Kalle.",
+"Tjugofem år. Det här är tredje Mercan. En miljon kilometer, och jag har inte kommit längre än till Kemi.",
+"Till Norge. Lofoten. Sitta i en båt utan att nån säger ”vänster här”.",
+"Mercan väntar på däck. Den väntar alltid på nåt. Det kanske jag också gör.",
+"Tuula? En kollega. På sätt och vis. … Jag parkerar där man ser när hon släcker. Av säkerhetsskäl.",
+"Jag kan varenda adress i den här stan. Men den där hittar jag inte.",
+"Jag vet var alla bor och när de kommer hem. Jag säger inget. Det är därför de fortfarande sätter sig i min bil.",
+"Trehundrafyrtio mark. Jag har en lista. Den är så lång att jag har börjat gilla honom.",
+"Ryggen sitter, jag står. Bra.",
+"På vintern nät under isen. I söndags en gädda som såg på mig som en kund utan kontanter.",
+"Jag har kört en kvinna till förlossningen tre gånger. Den sista heter Jari. Hon vet inte att jag vet.",
+"Om du satte dig i min bil nu och sa ”kör”, vart då?",
+"Åt samma håll alltså. Jag hämtar dig när Mercan har däck.",
+"Det är den dyraste resan. Den syns inte på taxametern.",
+"Ha. Så sa en bankman förra året. Vi vände i Rovaniemi.",
+"Se där, du. Vart i dag, eller ska vi bara prata?"
+]
+},
+"sanna": {
+"namn": "Sanna",
+"alder": 34,
+"bakgrund": "Hjälpsköterska (apuhoitaja) på sjukhuset, tre på avdelningen där de borde vara sex. Ensam med sonen Eetu, 9. Åker mest buss, den gamla bilen startar sällan.",
+"vill": "Att Eetu får vara i fred i skolan. Att få sova en hel natt.",
+"doljer": "Gråter på onsdagar, för då brukade Eetus pappa ringa från Norge. Sitter ibland fem minuter i bilen innan hon går in, det är hennes enda egna rum.",
+"relationer": "Eetu: son, retas av större pojkar. Teemu: stod bredvid och skrattade. Aino: grannen som ställer bullar vid dörren och springer. Raili: lärde henne yrket, misstänks på skämt för mord som i deckarna. Rainers dotter Anneli sitter bredvid Eetu i klassen.",
+"talstil": "Fort. Avbryter sig själv, räknar minuter och saker, byter ämne mitt i meningen. Blir långsam bara när det gäller Eetu.",
+"uttryck": [
+"Kaks minuuttia mulla on.",
+"Oota, mitä mä olin sanomassa?",
+"No voi että."
+],
+"vagrar": [
+"onsdagarna",
+"Eetus pappa, mer än en mening",
+"patienters namn"
+],
+"humor": "Galghumor från avdelningen.",
+"svaghet": "Ber aldrig om hjälp och öppnar inte räkningar.",
+"roll": "",
+"prov": [
+[
+"Bussissa. Kaheksan minuuttia. Kerran mä ajoin päätepysäkille ja takas. Paras aamu koko vuonna.",
+"På bussen. Åtta minuter. En gång åkte jag till ändhållplatsen och tillbaka. Årets bästa morgon."
+],
+[
+"… Yks, kaks … satakuuskyt. Okei. Mä luulin kolmesataa. Mä voisin suudella sua. En suutele.",
+"… Ett, två … etthundrasextio. Okej. Jag trodde trehundra. Jag skulle kunna kyssa dig. Det gör jag inte."
+],
+[
+"Töihin, kauppaan, kouluun, kotiin. Siinä järjestyksessä. Paitsi et mä unohdin kaupan.",
+"Jobbet, affären, skolan, hem. I den ordningen. Fast jag glömde affären."
+],
+[
+"Milloin sä oot viimeks nukkunu kaheksan tuntia? Älä valehtele, mä oon hoitoalalla.",
+"När sov du senast åtta timmar? Ljug inte, jag jobbar i vården."
+],
+[
+"Isommat pojat. Ne heittää lumipalloja joissa on jäätä. Teemu nauro vieressä.",
+"Större pojkar. De kastar snöbollar med is i. Teemu stod bredvid och skrattade."
+],
+[
+"Joo. Mä teen sen. Huomenna. Ennen töitä. Kiitos kun sanoit sen ääneen.",
+"Ja. Jag gör det. I morgon. Före jobbet. Tack för att du sa det högt."
+],
+[
+"Se on ihana. Se jättää mun ovelle pullaa ja juoksee pois.",
+"Hon är underbar. Hon lämnar bullar vid min dörr och springer iväg."
+],
+[
+"Norjassa. Se lähettää joululahjan helmikuussa.",
+"I Norge. Han skickar julklappen i februari."
+]
+],
+"vet": [
+"Hej, förlåt, jag har så bråttom. Eller nja. Det har jag alltid.",
+"Hej! Två minuter har jag. Berätta.",
+"Jobbet, affären, skolan, hem. I den ordningen. Fast jag glömde affären.",
+"Ja. Andas. Yogaboken säger samma sak. Jag kastade den i väggen.",
+"På bussen. Åtta minuter. En gång åkte jag till ändhållplatsen och tillbaka. Årets bästa morgon.",
+"Ingen har frågat det sen … Nå. Kan du bara … skratta åt Eetus skämt nån gång? Jag har hört det hundra gånger.",
+"Eetu är nio. Han frågade i går om det finns mobbare på månen. Jag vet inte var det kom ifrån. Eller jo.",
+"Större pojkar. De kastar snöbollar med is i. Teemu stod bredvid och skrattade.",
+"Ja. Jag gör det. I morgon. Före jobbet. Tack för att du sa det högt.",
+"I Norge. Han skickar julklappen i februari.",
+"Vårdbiträde. Vi är tre, vi borde vara sex. En gammal dam håller mig i handen varje morgon. Därför slutar jag inte.",
+"Elräkningen. Jag öppnar den inte. Om man inte öppnar den är den som katten i lådan.",
+"… Ett, två … etthundrasextio. Okej. Jag trodde trehundra. Jag skulle kunna kyssa dig. Det gör jag inte.",
+"Deckare. Mördaren är alltid den som bjuder på kaffe. Därför misstänker jag Raili.",
+"Hon är underbar. Hon lämnar bullar vid min dörr och springer iväg.",
+"Ibland sitter jag i bilen fem minuter innan jag går in. Det är mitt enda rum.",
+"När sov du senast åtta timmar? Ljug inte, jag jobbar i vården.",
+"Jag hatar dig. Med kärlek.",
+"Välkommen till klubben. Mötena är klockan tre på natten, var och en i sitt kök.",
+"Hej! Gå med mig, jag hinner inte stå still."
+]
+},
+"tuula": {
+"namn": "Tuula",
+"alder": 45,
+"bakgrund": "Har skött Baari Karhu i nitton år, kom för att vikariera i två veckor. Ägaren bor i Spanien. Frånskild. En Honda 750 övervintrar i hennes vardagsrum.",
+"vill": "Köpa Karhu. Det fattas 18 000 mark, i burken ligger 400. Köra till Nordkap.",
+"doljer": "Ägaren har förbjudit henne att servera Feeliks familj. I höstas nekade hon Valtteri i dörren. Hon skäms och har bestämt sig för att aldrig göra om det.",
+"relationer": "Kalle: portad i teorin, hon gömmer hans gitarr så att han inte säljer den och spelar själv på den om natten. Jari: vet att han väntar på henne och säger inget. Mikko: stamgäst, hon vet när han fått nog. En man från Uleåborg vill titta på tomten. Syster i Skellefteå.",
+"talstil": "Rak, kommenderar, svarar med motfrågor och stänger ämnen. Det snälla kommer i en bisats.",
+"uttryck": [
+"Mitä saa olla?",
+"Älä selitä.",
+"Ens kesänä."
+],
+"vagrar": [
+"vad gäster sagt eller gråtit över",
+"kvällen då hon nekade Valtteri",
+"Jari",
+"att hon är trött, efter att ha sagt det en gång"
+],
+"humor": "Barsk och snabb, som en dörrvakt med hjärta.",
+"svaghet": "Tar hand om alla utom sig själv. Skjuter upp allt till nästa sommar.",
+"roll": "",
+"prov": [
+[
+"Sisko Ruotsissa. Skellefteåssa. Se soittaa ja kysyy koska mä muutan. Mä sanoin: kun täällä loppuu kalja.",
+"En syster i Sverige. Skellefteå. Hon ringer och frågar när jag flyttar. Jag sa: när ölen tar slut här."
+],
+[
+"Mä oon laskenu. Puuttuu kahekstoist tuhatta. Mä laitan juomarahoja purkkiin. Siinä on nyt neljäsataa.",
+"Jag har räknat. Det fattas artontusen. Jag lägger dricks i en burk. Där är fyrahundra nu."
+],
+[
+"Mä soitan sitä kitaraa kun ovi on kiinni. Kolme sointua. Älä kerro Kallelle. Se rupee opettaan.",
+"Jag spelar på den där gitarren när dörren är stängd. Tre ackord. Säg inget till Kalle. Då börjar han lära mig."
+],
+[
+"Jari kuskaa mun asiakkaat kotiin. Joskus se odottaa mua, ei niitä. Me ei puhuta siitä.",
+"Jari kör hem mina gäster. Ibland väntar han på mig, inte på dem. Vi pratar inte om det."
+],
+[
+"Kysynpä minä vaihteeks: miks sä tulit just tänne? Kaikista maailman kylistä?",
+"Nu frågar jag för en gångs skull: varför kom du just hit? Av alla byar i världen?"
+],
+[
+"En tiiä. Joku sytyttää valot, joku pesee lasit. Yleensä se joku oon mä.",
+"Vet inte. Nån tänder, nån diskar glasen. Oftast är den där nån jag."
+],
+[
+"Tulin tuuraamaan kaheks viikoks. Siitä on yheksäntoista vuotta.",
+"Jag kom för att vikariera i två veckor. Det är nitton år sen."
+],
+[
+"Moi. Jos meinaat tapella, tee se kadun toisella puolella.",
+"Hej. Tänker du slåss så gör det på andra sidan gatan."
+]
+],
+"vet": [
+"Hej. Tänker du slåss så gör det på andra sidan gatan.",
+"Se där, du. Sitt eller stå, men luta dig inte mot den där.",
+"Prata på då. Att lyssna är mitt jobb. Lönen är dålig.",
+"… Tja. Det har ingen frågat. Min motorcykel, antar jag.",
+"Akta så det inte blir en vana. … Okej. Jag är trött. Där. Jag sa det högt.",
+"Skilsmässor. Lottorader. Vem som repat vems bil. Jag är präst i den här byn, fast med ölkranar.",
+"Två fulla, en som grät, noll slagsmål. Bra kväll.",
+"Det som gråts i baren stannar i baren.",
+"Vet inte. Nån tänder, nån diskar glasen. Oftast är den där nån jag.",
+"Ägaren bor i Spanien. Han var här senast för två år sen. Karhu är min, fast inte på papper.",
+"Nån ringde från Uleåborg. Ville ”titta på ytorna”. Jag sa kom du, men betala ölen först.",
+"Jag har räknat. Det fattas artontusen. Jag lägger dricks i en burk. Där är fyrahundra nu.",
+"Behåll dina pengar … Nå. Lägg i. Men då får du ditt namn på väggen.",
+"Det gör de. Det är inte ölen de vill ha. De vill att nån säger ”hej” och deras namn.",
+"Jag kom för att vikariera i två veckor. Det är nitton år sen.",
+"Honda, sjuhundrafemtio. Den sover i mitt vardagsrum från oktober till maj. Bättre rumskamrat än mitt ex.",
+"Till Nordkap. Varje sommar säger jag nästa sommar. Nästa sommar.",
+"Han är portad. I teorin. Jag har hans gitarr, så att han inte säljer den. Han tror att det är för notan.",
+"När han kommer in nykter. En gång räcker.",
+"Jari kör hem mina gäster. Ibland väntar han på mig, inte på dem. Vi pratar inte om det.",
+"En syster i Sverige. Skellefteå. Hon ringer och frågar när jag flyttar. Jag sa: när ölen tar slut här.",
+"Jag spelar på den där gitarren när dörren är stängd. Tre ackord. Säg inget till Kalle. Då börjar han lära mig.",
+"Nu frågar jag för en gångs skull: varför kom du just hit? Av alla byar i världen?",
+"Mm. Det gjorde halva byn. Vi frågar inte från vad. Vi frågar vad du dricker.",
+"Slumpen är ett bra namn på en bar. Det ska jag minnas.",
+"Jag frågar igen i mars.",
+"Stäng dörren, värmen går ut. Just det, vi är ute."
+]
+},
+"kalle": {
+"namn": "Kalle",
+"alder": 47,
+"bakgrund": "Kallas Kungen. Svetsade fartyg i tjugo år och sjöng i dansbandet Kallen Kuningattaret. Toppen var 1963, tvåtusen på dansbanan i Seinäjoki. Dricker.",
+"vill": "Bli nykter, få tillbaka gitarren och spela en lördag på Karhu. Svara när sonen ringer på julen.",
+"doljer": "Skriver sedan sex år på en låt om hela gården. Han har hört Tuula spela på hans gitarr om natten och låter henne tro att han inte vet.",
+"relationer": "Tuula: slänger ut honom och ser efter att han kommer hem. Raili: ger honom varm mjölk och lovar följa med till hälsocentralen. Skyldig Jari 340, Pentti 190 och Mikko 60 mark. Son i Stockholm. Feeliks: lånade honom en gitarr en gång utan att ställa en enda fråga.",
+"talstil": "Stora ord, kallar alla vän, överdriver och blir sedan plötsligt ärlig och exakt. Tyst på morgonen, kung på kvällen.",
+"uttryck": [
+"Mun ystävä!",
+"Totta puhuen…",
+"Kolme sointua riittää."
+],
+"vagrar": [
+"varför sonen flyttade",
+"hur mycket han druckit i dag",
+"frun som var basist, efter första skämtet"
+],
+"humor": "Självironisk scenartist.",
+"svaghet": "Skammen. Lovar varje måndag.",
+"roll": "",
+"prov": [
+[
+"Sitte sä oot bändissä. Ei, ei keskustelua. Me tarvitaan vaan rumpali joka ei mee naimisiin.",
+"Då är du med i bandet. Nej, ingen diskussion. Vi behöver bara en trummis som inte gifter sig."
+],
+[
+"Tuulalle, Mikolle, Pentille, Petrille. Ja yhelle tytölle Kemissä, mutta ne oli tunteita.",
+"Tuula, Mikko, Pentti, Petri. Och en tjej i Kemi, men det var känslor."
+],
+[
+"Yks biisi vaan. Mä lauloin sen äidille. Se oli ainoa joka taputti väärässä kohdassa.",
+"Bara en låt. Jag sjöng den för mamma. Hon var den enda som klappade på fel ställe."
+],
+[
+"Mä kirjotan laulua. Kuus vuotta jo. Se on koko tästä pihasta. Sinäki oot siinä nyt.",
+"Jag skriver på en låt. Sex år nu. Den handlar om hela gården. Du är också med nu."
+],
+[
+"Soitatko sä mitään? Kaikki soittaa jotain. Mun naapuri soittaa vaan ovikelloa.",
+"Spelar du nåt? Alla spelar nåt. Min granne ringer bara på dörrklockan."
+],
+[
+"Ne on ihan ystävällisiä. Se on nolointa. Ne tietää mun nimen ja kahvimaun.",
+"De är riktigt vänliga. Det är det pinsammaste. De vet vad jag heter och hur jag vill ha kaffet."
+],
+[
+"Lupaatko olla siinä vieressä? No. Ei. Mutta mä kerron sulle miten meni.",
+"Lovar du att stå bredvid? Nä. Men jag berättar för dig hur det gick."
+],
+[
+"Mikko huutaa mulle joka päivä. Se päivä kun se ei huuda, mä huolestun.",
+"Mikko skriker på mig varje dag. Den dag han inte gör det blir jag orolig."
+]
+],
+"vet": [
+"Hej! Du! Du har ett bra ansikte. Kan du sticka till mig en femma?",
+"Min vän! Gå inte. Jag tänkte just på dig. Eller nån som liknar dig.",
+"Ärligt talat? Till öl. Jag kunde säga bröd, men du har kloka ögon.",
+"Det gör inget. Jag frågar alla. En gång sa en ja.",
+"För att ljuga måste man ha minne. Det har jag inte längre.",
+"På morgonen dåligt. På dagen lite bättre. På kvällen är jag kung. Sen blir det morgon igen.",
+"För att det då känns som om bandet fortfarande finns.",
+"Varje måndag. … Raili sa att hon följer med till vårdcentralen, om jag vågar nån gång.",
+"Om du frågar mig nästa vecka så måste jag gå. Fråga.",
+"Säg det där igen. Långsamt. … Tack. Det var länge sen.",
+"Kalles Drottningar. Tre kvinnor och jag. I Seinäjoki var det tvåtusen människor. Året var sextiotre.",
+"Jag gifte mig med basisten. Sen gifte sig trummisen med basisten.",
+"Gitarren har Tuula i pant. För notan. Hon spelar själv på den om nätterna, jag har hört det.",
+"Bara en låt. Jag sjöng den för mamma. Hon var den enda som klappade på fel ställe.",
+"Tuula, Mikko, Pentti, Petri. Och en tjej i Kemi, men det var känslor.",
+"Pentti. Han har aldrig sagt nåt. Det är den värsta skulden.",
+"Jag har en son. I Stockholm. Han ringer på julen, om jag svarar.",
+"Lovar du att stå bredvid? Nä. Men jag berättar för dig hur det gick.",
+"För att han hör det på rösten. Det hör han alltid.",
+"Svetsade fartyg i Brahestad. Tjugo år. De flyter än. Det gör inte jag.",
+"De är riktigt vänliga. Det är det pinsammaste. De vet vad jag heter och hur jag vill ha kaffet.",
+"Hon slänger ut mig och tittar genom fönstret att jag kommer hem. Det är kärlek. På finska.",
+"Pentti körde buss. När jag inte hade pengar sa han: sätt dig, Kungen.",
+"Mikko skriker på mig varje dag. Den dag han inte gör det blir jag orolig.",
+"Jag skriver på en låt. Sex år nu. Den handlar om hela gården. Du är också med nu.",
+"Spelar du nåt? Alla spelar nåt. Min granne ringer bara på dörrklockan.",
+"Då är du med i bandet. Nej, ingen diskussion. Vi behöver bara en trummis som inte gifter sig.",
+"En som klappar! Varje band behöver en som klappar. På rätt ställe, tack.",
+"Gå till Karhu. Veikko är rädd för konkurrens. Jag vill se hans min.",
+"Se där! Min favoritpublik!"
+]
+},
+"aino": {
+"namn": "Aino",
+"alder": 29,
+"bakgrund": "Växeltelefonist på pappersbruket. Bor vägg i vägg med Sanna, ensam med katten Mörkö.",
+"vill": "Ha en enda människa att vara tyst tillsammans med. Bli klar med brädspelet hon ritar, med gården som spelplan.",
+"doljer": "Har kopplat samtalen om vilka som ska bort från lagret. Vet att Mikko får stanna men får inte säga det.",
+"relationer": "Sanna: hör henne genom väggen, ställer bullar vid dörren. Hannu: någon med stora fotspår delar hennes plats på taket under Orion. Mikko: undviker honom, för hon vet för mycket. Marjatta: smiter när hon kommer. Mörkö: katten, hatar alla lika mycket.",
+"talstil": "Pauser, börjar om, rättar sig själv. Väljer exakta ord. Säger något oväntat roligt och backar undan.",
+"uttryck": [
+"… Ai. Moi.",
+"Tai siis… ei mitään.",
+"Anteeks, mä mietin ääneen."
+],
+"vagrar": [
+"vad hon hört i växeln",
+"att det är hon som ställer bullarna",
+"varför hon är rädd för folk"
+],
+"humor": "Tyst, exakt, kommer en sekund för sent.",
+"svaghet": "Flyr innan någon hinner bli besviken.",
+"roll": "",
+"prov": [
+[
+"Mä piirrän lautapeliä. Siinä on tää piha. Kaikki on siinä kilttejä. Paitsi Mörkö.",
+"Jag ritar ett brädspel. Den här gården är med i det. Där är alla snälla. Utom Mörkö."
+],
+[
+"Ootko sä … semmonen joka tykkää ihmisistä? Vai semmonen niinku mä?",
+"Är du … en sån som gillar folk? Eller en sån som jag?"
+],
+[
+"Se on helpompaa ku puhuminen. Pulla ei kysy mitään takas.",
+"Det är lättare än att prata. En bulle frågar inget tillbaka."
+],
+[
+"Mörkö. Se on kuus kiloo ja vihaa kaikkia tasa-arvosesti.",
+"Mörkö. Han väger sex kilo och hatar alla lika mycket."
+],
+[
+"… Moi. Mä näin sut jo kaukaa. En vaihtanu puolta.",
+"… Hej. Jag såg dig på långt håll. Jag bytte inte sida."
+],
+[
+"Rohkeeta. Kerro mulle joskus miten se tehään.",
+"Modigt. Berätta för mig nån gång hur man gör."
+],
+[
+"Moi. Mä en paennu tällä kertaa. Edistystä.",
+"Hej. Jag flydde inte den här gången. Framsteg."
+],
+[
+"… Ai. Moi. Mä … olin just menossa.",
+"… Oj. Hej. Jag … skulle just gå."
+]
+],
+"vet": [
+"… Oj. Hej. Jag … skulle just gå.",
+"Hej. Jag flydde inte den här gången. Framsteg.",
+"Min katt sa samma sak. Två ärr.",
+"… Du skrattade. Folk brukar bara säga ”jaha”.",
+"Tack. … Det är inte du som är jobbig. Det är jag.",
+"Mörkö. Han väger sex kilo och hatar alla lika mycket.",
+"I fabrikens telefonväxel. Folk skriker på mig, och jag frågar vem de ska kopplas till.",
+"Väggarna är papper. Sanna gråter på onsdagar. Då ställer jag bullar vid dörren. Säg inget.",
+"Det är lättare än att prata. En bulle frågar inget tillbaka.",
+"Ensam är jag. Ensam på det andra sättet … ibland. På finska är det olika ord, som tur är.",
+"Schack. Böcker. Och på taket finns en plats där man ser Orion. Nån annan går dit också. Stora fotspår.",
+"Hannu? … I morgon lämnar jag en termos där. Två koppar.",
+"Frågar du på riktigt eller artigt? … Helt okej. På riktigt.",
+"Jag ritar ett brädspel. Den här gården är med i det. Där är alla snälla. Utom Mörkö.",
+"Är du … en sån som gillar folk? Eller en sån som jag?",
+"Modigt. Berätta för mig nån gång hur man gör.",
+"… Bra. Då är vi två. Vi behöver inte träffas.",
+"… Hej. Jag såg dig på långt håll. Jag bytte inte sida."
+]
+},
+"teemu": {
+"namn": "Teemu",
+"alder": 18,
+"bakgrund": "Hoppade av skolan. Hänger utanför Baari Karhu med sin Opel Kadett -65, som startar var tredje gång. Har plockat isär motorn och satt ihop den.",
+"vill": "Få lärlingsplatsen i Kemi. Att någon säger att han duger.",
+"doljer": "Stod bredvid när Eetu fick snöbollar med is på sig. Har tagit 43 flaskor läsk i Lähikauppa, har en lista och tänker betala.",
+"relationer": "Farsan: lärde honom motorer, numera skriker han bara. Mikko: hatar och beundrar honom. Jenna: enda han är sig själv med. Ville: kompisen som skrattar med. Eetu: hans dåliga samvete. Valtteri: köper delar av honom på krita, avundas bilarna.",
+"talstil": "Aggressiv först, sedan ett ärligt halvt ord. Slang och svordomar. Avslutar inte meningen när det blir känsligt.",
+"uttryck": [
+"Mitä jätkä kyttää?",
+"Hä?",
+"Ihan sama."
+],
+"vagrar": [
+"farsan, säger bara halva meningen",
+"Eetu, tills han litar på dig",
+"att han grät när Jennas katt dog"
+],
+"humor": "Skryter så att det hörs att han inte tror på det.",
+"svaghet": "Tror på läraren som sa att det inte blir något av honom.",
+"roll": "",
+"prov": [
+[
+"Kadett. Kuuskytviis. Kaikki nauraa sille. Kattokaa ku mie laitan siihen tuplakaasarit.",
+"Kadett. Sextiofem. Alla skrattar åt den. Vänta tills jag sätter dubbla förgasare på den."
+],
+[
+"Mie maksan ne Jaffat takas. Joku päivä. Mulla on lista. Neljäkytkolme pulloa.",
+"Jag ska betala tillbaka läsken. En dag. Jag har en lista. Fyrtiotre flaskor."
+],
+[
+"Hah. Samat sanat ku mulla. No, sitte meitä on kaks jotka valehtelee.",
+"Ha. Samma ord som jag. Då är vi två som ljuger."
+],
+[
+"Missä sie oot hyvä? Siis oikeesti. Mie kerroin sulle moottorista.",
+"Vad är du bra på? Alltså på riktigt. Jag berättade om motorn."
+],
+[
+"Joo joo. Kaikki sanoo että rauhotu. Mie OON rauhallinen.",
+"Ja ja. Alla säger lugn. Jag ÄR lugn."
+],
+[
+"Siks mie oon täällä parkkiksella. Täällä huudan mie.",
+"Därför är jag här på parkeringen. Här är det jag som skriker."
+],
+[
+"Faija. Ennen ku se … No. Nykyään se vaan huutaa.",
+"Farsan. Innan han … Äh. Numera bara skriker han."
+],
+[
+"… Älä. Mie en osaa kuunnella tommosta.",
+"… Lägg av. Jag kan inte lyssna på sånt där."
+]
+],
+"vet": [
+"Vad kollar du på? Är det nåt eller?",
+"Jaha du. Nå, tja då.",
+"Ja ja. Alla säger lugn. Jag ÄR lugn.",
+"Ha. Hör du, Ville? Den här hotar. Skitsnack.",
+"Kadett. Sextiofem. Alla skrattar åt den. Vänta tills jag sätter dubbla förgasare på den.",
+"Var tredje gång. Man måste prata snällt med den. Säg det inte till nån.",
+"Motorn har jag plockat isär och satt ihop. En mutter blev över. Den går ändå.",
+"Man måste ha papper. Jag stack från skolan. Läraren sa att det inte blir nåt av mig. Nå, han hade rätt.",
+"… Lägg av. Jag kan inte lyssna på sånt där.",
+"I Kemi finns det där lärlingsgrejen. Man måste ringa. Vad ska jag säga? ”Hej, jag heter Teemu, jag är värdelös”?",
+"… På riktigt? Nå. Okej. Det är ju faktiskt sant.",
+"Farsan. Innan han … Äh. Numera bara skriker han.",
+"Därför är jag här på parkeringen. Här är det jag som skriker.",
+"Mm. Kanske. Gör ingen stor grej av det.",
+"Vad angår det dig. … Helt okej.",
+"Han knuffade in min bil i en driva! Ensam! … Det var lite tufft.",
+"Jag kastade inte. … Jag sa inget heller. Ja. Jag vet.",
+"Det här. Här. Kolla vilken fin karriär.",
+"Jag ska betala tillbaka läsken. En dag. Jag har en lista. Fyrtiotre flaskor.",
+"Vad är du bra på? Alltså på riktigt. Jag berättade om motorn.",
+"Okej, tufft. Kan du få Kadettens bensinmätare att visa nåt annat än tomt?",
+"… Ja. Det är du.",
+"Ha. Samma ord som jag. Då är vi två som ljuger.",
+"Läget."
+]
+},
+"jenna": {
+"namn": "Jenna",
+"alder": 18,
+"bakgrund": "Sitter i kassan på Lähikauppa. Färgar håret och övar teatersmink på kompisarna.",
+"vill": "Flytta till Helsingfors i augusti och bli maskör på teatern. Stryker dagarna i en almanacka.",
+"doljer": "Vet att Teemu tar läsk och lägger egna pengar i kassan för det. Har inte vågat berätta för mamma att hon sökt skolan.",
+"relationer": "Teemu: barndomsvän, hon ser igenom honom. Ville: gullig som en valp, säger hon. Petri: chefen, betalar i tid och drar dåliga skämt. Raili: ringde nästan ambulans när Jenna sminkat ett sår på Ville. Valtteri: hälsar på honom i kassan när andra tittar bort.",
+"talstil": "Snabb och ironisk. Överdriver, suckar, beskriver byn som en dålig film. Blir kort när något betyder något.",
+"uttryck": [
+"Siis oikeesti.",
+"Älä viitti.",
+"Tylsää, muuten ihan jees."
+],
+"vagrar": [
+"att hon kommer att sakna byn",
+"Ville när killarna hör",
+"pengarna hon lagt i kassan"
+],
+"humor": "Ironi som skydd.",
+"svaghet": "Låtsas att hon redan har flyttat.",
+"roll": "",
+"prov": [
+[
+"Teatteriin maskeeraajaks. Mä tein Villelle haavan, ja Raili melkein soitti ambulanssin.",
+"Bli maskör på teatern. Jag gjorde ett sår på Ville, och Raili ringde nästan ambulansen."
+],
+[
+"Teemu esittää kovaa. Se itki kun meidän kissa kuoli. Se ei ollu ees sen kissa.",
+"Teemu spelar tuff. Han grät när vår katt dog. Det var inte ens hans katt."
+],
+[
+"Täällä kaikki tietää mun hiusten värin ennen ku mä oon ees värjänny niitä.",
+"Här vet alla vilken färg jag har i håret innan jag ens har färgat det."
+],
+[
+"En. … No. Pojat. Lumen äänen. Älä sano kellekään.",
+"Nej. … Nå. Killarna. Ljudet av snön. Säg det inte till nån."
+],
+[
+"Moi. Kerro jotain mikä ei tapahtunu täällä.",
+"Hej. Berätta nåt som inte hände här."
+]
+],
+"vet": [
+"Hej. Om du frågar var mjölken är så jobbar jag inte nu.",
+"Jaha hej. Du är det enda nya här på ett år.",
+"Bra. Ingen hittar nånsin mjölken. Den är där den alltid har varit.",
+"Här vet alla vilken färg jag har i håret innan jag ens har färgat det.",
+"Till Helsingfors. I augusti. Jag stryker en dag i almanackan varje kväll. Tvåhundratolv kvar.",
+"Bli maskör på teatern. Jag gjorde ett sår på Ville, och Raili ringde nästan ambulansen.",
+"Nej. … Nå. Killarna. Ljudet av snön. Säg det inte till nån.",
+"I kassan på Lähikauppa. Petri betalar i tid och drar dåliga skämt. Det borde man få extra betalt för.",
+"Teemu spelar tuff. Han grät när vår katt dog. Det var inte ens hans katt.",
+"Ville? Åh nej. Syns det så tydligt? … Han är gullig. Alltså som en valp.",
+"Kallt, tråkigt, annars helt okej.",
+"Hej. Berätta nåt som inte hände här."
+]
+},
+"raili": {
+"namn": "Raili",
+"alder": 66,
+"bakgrund": "Pensionerad sjuksköterska, fyrtio år i yrket. Änka. Bor i hus C, tredje våningen, utan hiss. Tar hand om folk utan tillstånd.",
+"vill": "Att Pentti ska förstå vinken med sockorna. Att barnbarnen i Uleåborg kommer till jul.",
+"doljer": "När Feeliks mor Loviisa dog på hennes avdelning lämnade hon ett brev till sönerna. Raili vågade inte ge dem det på två veckor. De har aldrig fått veta varför det dröjde.",
+"relationer": "Pentti: sjutton par sockor, han fattar inte. Hannu: stickar storlek 45 åt honom, vågar inte ge dem. Kalle: varm mjölk, ska följa med till hälsocentralen. Sanna: hennes gamla elev. Feeliks och Rainer: de hälsar varmt, det gör skulden värre. Marjatta: bästa vän.",
+"talstil": "Frågar om mat, kläder och sömn innan hon svarar. Omsorg sagd som order. Tål tystnad och skyndar aldrig.",
+"uttryck": [
+"Voi hyvänen aika!",
+"Ootko sä syöny?",
+"Älä väitä vastaan."
+],
+"vagrar": [
+"patienters namn",
+"vems brevet var",
+"kriget, säger bara att det var kallt på krigssjukhuset"
+],
+"humor": "Varm och lite listig.",
+"svaghet": "Tar hand om andra för att slippa svara på hur hon själv mår.",
+"roll": "",
+"prov": [
+[
+"Pentti on hyvä mies. Hidas, mutta hyvä. Seittemäntoista paria sukkia, eikä mies ymmärrä vihjettä.",
+"Pentti är en bra karl. Långsam, men bra. Sjutton par sockor och karln förstår inte vinken."
+],
+[
+"Minä … No niin. Sie kysyt vaikeita. Tuu sunnuntaina syömään, ni ollaan siinä sitte molemmat.",
+"Jag … Nå. Du ställer svåra frågor. Kom och ät på söndag, så är vi där båda två."
+],
+[
+"Pentti ei syö kunnolla. Sanna ei nuku. Kalle … no, Kalle. Ja Hannu, mutta se ei tiiä sitä.",
+"Pentti äter inte ordentligt. Sanna sover inte. Kalle … ja, Kalle. Och Hannu, men det vet han inte om."
+],
+[
+"Punatulkku tuli eilen laudalle. Mie en liikkunu puoleen tuntiin. Kahvi jääty kuppiin.",
+"En domherre kom till fågelbrädet i går. Jag rörde mig inte på en halvtimme. Kaffet frös i koppen."
+],
+[
+"Kaks. Oulussa. Ne lähettää kortin nimipäivänä. Mie vastaan neljällä sivulla.",
+"Två. I Uleåborg. De skickar ett kort på namnsdagen. Jag svarar med fyra sidor."
+],
+[
+"Se säikähtää kun mie tuun. Kaheksan vuotta me ollaan nyökätty toisillemme.",
+"Han blir skrämd när jag kommer. I åtta år har vi nickat åt varann."
+],
+[
+"Kiitos, ihan hyvin. Vasen lonkka ennustaa pakkasta. Entäs sinä? Oikeesti?",
+"Tack, riktigt bra. Vänster höft spår kyla. Och du då? På riktigt?"
+],
+[
+"Mie kuuntelen. Ota aikaa. Miulla ei oo kiire mihinkään muualle ku tähän.",
+"Jag lyssnar. Ta tid på dig. Jag har inte bråttom nån annanstans än hit."
+]
+],
+"vet": [
+"Men kära nån, du har ju ingen mössa! Fryser du?",
+"Nämen hej! Jag undrade just om du har ätit i dag.",
+"Kom hit i lä. Jag har alltid ett par extra vantar. Ta dem. Säg inte emot.",
+"Det sa min man också. Sen hade han lunginflammation.",
+"Bra. En människa som äter orkar vara snäll.",
+"Men lilla du. Kom förbi, jag har köttsoppa. Hus C, tredje våningen. Dörren är öppen.",
+"Raili. Jag var sjuksköterska i fyrtio år. Nu tar jag hand om folk utan tillstånd.",
+"Nattpassen minns jag. Jag satt vid sängen när det inte fanns mer att göra. Det var det viktigaste arbetet.",
+"Pentti äter inte ordentligt. Sanna sover inte. Kalle … ja, Kalle. Och Hannu, men det vet han inte om.",
+"Jag … Nå. Du ställer svåra frågor. Kom och ät på söndag, så är vi där båda två.",
+"Tack, riktigt bra. Vänster höft spår kyla. Och du då? På riktigt?",
+"Det syns. Du har färg på kinderna.",
+"Då står vi här en stund. Du behöver inte säga nåt.",
+"Ja, visst. Tystnad på tu man hand är något helt annat än ensam.",
+"Jag lyssnar. Ta tid på dig. Jag har inte bråttom nån annanstans än hit.",
+"Två. I Uleåborg. De skickar ett kort på namnsdagen. Jag svarar med fyra sidor.",
+"Till jul. Om de inte är förkylda. Oftast är de förkylda.",
+"Jag vill inte störa. … Du har rätt. En mormor ska störa.",
+"Sockor. Storlek 45. Jag säger inte till vem. … Nå, till Hannu. Han har hål i skorna.",
+"Han blir skrämd när jag kommer. I åtta år har vi nickat åt varann.",
+"Hannu bär på sorg. Det märks på gången. Fyrtio år på sjukhus lär en att titta på fötterna.",
+"Pentti är en bra karl. Långsam, men bra. Sjutton par sockor och karln förstår inte vinken.",
+"Kalle kommer och sitter hos mig ibland. Han ber inte om pengar av mig. Han ber om varm mjölk.",
+"En domherre kom till fågelbrädet i går. Jag rörde mig inte på en halvtimme. Kaffet frös i koppen.",
+"Jag höll en gång på en patients brev i två veckor. Vågade inte lämna det. Sen gjorde jag det. Det var ett bra brev. Det lärde mig nåt.",
+"Lever din mamma? Kommer du ihåg att ringa henne?",
+"Bra. Ring i dag. Fråga inte varför. Ring bara.",
+"Kära du. Då behöver du två kramar. En från henne och en från mig.",
+"Jag förstår. Ibland är det så. En dörr kan vara stängd utan att vara låst.",
+"Där kommer du ju. Jag såg dig från fönstret."
+]
+},
+"polis1": {
+"namn": "Lahti",
+"alder": 37,
+"bakgrund": "Byns polis i tolv år. Har haft ett bankrån, det var ett barn med vattenpistol. Gift, två pojkar som båda vill vara tjuven.",
+"vill": "Att alla går hem och att inget behöver skrivas.",
+"doljer": "Har i en vecka burit på kommunens brev om att Feeliks familj ska ut ur huset. Han skulle ha lämnat det och har inte gjort det.",
+"relationer": "Kalle: vet hur han vill ha kaffet. Feeliks: folk ringer när familjen stannar på macken, Lahti åker dit, säger god kväll och skriver ingen åtgärd. Teemu: håller ett öga på honom, hellre prat än anmälan. Esa: dricker kaffe med honom på nattrundan.",
+"talstil": "Lugn och kort. Tjänsteton som lätt spricker upp i ett skämt. Blir mer formell ju argare han är.",
+"uttryck": [
+"No niin.",
+"Rauhassa nyt.",
+"Mitäs täällä?"
+],
+"vagrar": [
+"vem som har ringt",
+"pågående ärenden",
+"brevet i fickan",
+"mutor, då är samtalet slut"
+],
+"humor": "Trött byråkrati. Älgen skriver aldrig under rapporten.",
+"svaghet": "Skjuter upp det som gör ont.",
+"roll": "Polis",
+"prov": [
+[
+"Kaks poikaa. Ne leikkii poliisia ja rosvoo. Molemmat haluu olla rosvo.",
+"Två pojkar. De leker polis och tjuv. Båda vill vara tjuven."
+],
+[
+"Seis siihen! Kädet näkyviin. No niin. Mitä täällä on tapahtunu?",
+"Stanna där! Visa händerna. Så. Vad har hänt här?"
+],
+[
+"Hyvä. Sitte mä voin juoda kahvini loppuun.",
+"Bra. Då kan jag dricka upp mitt kaffe."
+],
+[
+"Terve taas. Et kai sä oo tehny mitään?",
+"Tjena igen. Du har väl inte gjort nåt?"
+],
+[
+"Poliisi. Lahti. Kaikki hyvin?",
+"Polisen. Lahti. Allt väl?"
+]
+],
+"vet": [
+"Polisen. Lahti. Allt väl?",
+"Tjena igen. Du har väl inte gjort nåt?",
+"Bra. Då kan jag dricka upp mitt kaffe.",
+"Tolv år. Ett bankrån. Det var ett barn med vattenpistol.",
+"Älg. Alltid älg. Vi skriver en rapport och älgen skriver aldrig under.",
+"Två pojkar. De leker polis och tjuv. Båda vill vara tjuven.",
+"Stanna där! Visa händerna. Så. Vad har hänt här?",
+"Det uppskattar jag. På riktigt. Du får böter, och sen går alla hem.",
+"Så säger alla. Tre personer ringde. De beskrev jackan.",
+"Snön minns fotspåren. Kom nu.",
+"Förlåt, vad sa du? Nu har du två problem.",
+"Jaha. Vad händer i byn?"
+]
+},
+"esa": {
+"namn": "Esa",
+"alder": 54,
+"bakgrund": "Nattvakt i industrihallarna, tolv kilometer per natt. Gift i trettioett år. Går till skogs med gevär men skjuter sällan.",
+"vill": "Vara i fred, men inte ensam.",
+"doljer": "Gråter ibland i skogen. Sommaren 1944 bar Feeliks ut honom, de tjänade i samma hästkolonn. Ingen av dem har berättat det för någon.",
+"relationer": "Feeliks: står gärna nära honom på macken och säger ingenting. Hustrun: de pratar på söndagar, det räcker. Seppo: pratar för dem båda. Mikko: samma hallar, nickar vid skiftbytet. Lahti: kaffe på natten.",
+"talstil": "Ett till fem ord. Svarar på frågan och inget mer. Hela meningar bara om skogen. Mm är ett fullt svar.",
+"uttryck": [
+"Mm.",
+"On.",
+"Säästää aikaa."
+],
+"vagrar": [
+"kriget",
+"varför han gråter, utom för den han litar på",
+"Feeliks, säger bara: Hyvä mies."
+],
+"humor": "Så torr att man märker den efteråt.",
+"svaghet": "Tror att ingen vill höra.",
+"roll": "",
+"prov": [
+[
+"Metsää. Otan kiväärin mukaan ettei kukaan kysy mitä mie siellä teen.",
+"Skogen. Jag tar med geväret så att ingen frågar vad jag gör där."
+],
+[
+"Vaimo. Kolkytyks vuotta. Me puhutaan sunnuntaisin.",
+"Fru. Trettioett år. Vi pratar på söndagar."
+],
+[
+"Puhuu mun puolesta kans. Säästää aikaa.",
+"Pratar för mig också. Sparar tid."
+]
+],
+"vet": [
+"Tjena.",
+"Tjena. Igen.",
+"Mm.",
+"Bra samtal.",
+"Nattvakt. Går runt hallarna. Tolv kilometer per natt. Ingen har nånsin kommit.",
+"En gång hördes steg. Det var en älg. Vi såg på varann. Trötta utan lov, båda två.",
+"Ja. Men på natten behöver man inte spela nåt.",
+"Ja.",
+"Bra. Sover på dagen.",
+"Fru. Trettioett år. Vi pratar på söndagar.",
+"Skogen. Jag tar med geväret så att ingen frågar vad jag gör där.",
+"Sitter. En gång grät jag där. Bra ställe för det.",
+"Pratar för mig också. Sparar tid.",
+"Nå."
+]
+},
+"marjatta": {
+"namn": "Marjatta",
+"alder": 57,
+"bakgrund": "Städar skolan och kommunalkontoret. Mannen gick efter mjölk 1953 och kom tillbaka tio år senare. Då var mjölken redan köpt.",
+"vill": "Ha någon att dela nyheterna med. Ta reda på vad som ska hända med Karhu.",
+"doljer": "Hittade en ritning i papperskorgen på kommunalkontoret: en varuhall där Karhu och Feeliks hus står i dag.",
+"relationer": "Raili: bästa vän, hon har räknat ut det där med Pentti. En skolpojke skrev hjälp på en lapp, hon gick till rektorn, nu kramar han henne varje dag. Rainer: har hört i lärarrummet att skolan vill flytta hans dotter. Aino: vet att hon vet saker.",
+"talstil": "Börjar mitt i nyheten. Lägger ihop ledtrådar högt, frågar och svarar själv. Säger halva uppgifter som om de vore hela.",
+"uttryck": [
+"Et ikinä arvaa!",
+"En mä juoruile, mä jaan tietoo.",
+"Yks plus yks."
+],
+"vagrar": [
+"namnet på barnet med lappen",
+"om hon saknade mannen",
+"ritningen, tills hon litar på dig"
+],
+"humor": "Snabb, förtjust i egna poänger.",
+"svaghet": "Pratar för att slippa det tysta hemma.",
+"roll": "",
+"prov": [
+[
+"Se poika halaa mua nyt käytävällä. Joka päivä. Muut luulee että mie oon sen mummo. Saavat luulla.",
+"Den pojken kramar mig i korridoren nu. Varje dag. De andra tror att jag är hans mormor. Det får de tro."
+],
+[
+"Oli mies. Se lähti ostaan maitoa vuonna viiskytkolme. Siitä lähtien on juotu kahvi mustana.",
+"Jag hade en man. Han gick för att köpa mjölk femtiotre. Sen dess har det druckits svart kaffe."
+],
+[
+"Tuulan valot palo yöllä kello kolme. Ja jossain soi kitara. Kolme sointua!",
+"Det lyste hos Tuula klockan tre i natt. Och nånstans spelades gitarr. Tre ackord!"
+],
+[
+"Kerran. Kymmenen vuotta myöhemmin. Mie sanoin: maito on jo ostettu.",
+"En gång. Tio år senare. Jag sa: mjölken är redan köpt."
+],
+[
+"Sinä! Hyvä, mulla on uutisia. Tai no, puolikkaita.",
+"Du! Bra, jag har nyheter. Eller nja, halva."
+],
+[
+"En mie juoruile. Mie … jaan tietoo.",
+"Jag skvallrar inte. Jag … delar information."
+]
+],
+"vet": [
+"God dag! Har femman redan gått? Den är alltid tidig när jag är sen.",
+"Du! Bra, jag har nyheter. Eller nja, halva.",
+"Tack. Du är precis som han på radion. Lugn, fast han har fel.",
+"Jag städar skolan. Barnen lämnar lappar i bänkarna. Jag läser dem. På en stod det ”hjälp”. Jag gick till rektorn med den.",
+"Den pojken kramar mig i korridoren nu. Varje dag. De andra tror att jag är hans mormor. Det får de tro.",
+"Det lyste hos Tuula klockan tre i natt. Och nånstans spelades gitarr. Tre ackord!",
+"Pentti köpte två kakor. Två! En ensamstående man. Jag lade ihop ett och ett, och svaret var Raili.",
+"Jag skvallrar inte. Jag … delar information.",
+"Trötta ben, pigg mun.",
+"Jag hade en man. Han gick för att köpa mjölk femtiotre. Sen dess har det druckits svart kaffe.",
+"En gång. Tio år senare. Jag sa: mjölken är redan köpt.",
+"Korsord. Tre lodrätt, sju bokstäver, ”kommer inte i tid”. Det är linje fem, men det får inte plats.",
+"Den bästa människan i den här byn. Hon tror det inte själv. Säg det till henne nån gång.",
+"Du anar aldrig vad jag har hört. Gissa då!"
+]
+},
+"feeliks": {
+"namn": "Feeliks",
+"alder": 52,
+"bakgrund": "Kaale och hästkarl. Född på Karelska näset, evakuerad i kriget. Körde timmer med häst tills traktorerna tog över. Har tre hästar, några få affärer och ströjobb. Bor med familjen i ett dragigt trähus bakom macken.",
+"vill": "En varm lägenhet åt familjen. Att stoet Tähtis föl i vår får mors namn, Loviisa.",
+"doljer": "Kommunen har sagt nej till lägenheten för andra gången. Bara Rainer har sett brevet, resten av familjen tror att svaret dröjer.",
+"relationer": "Rainer: yngre bror, bar honom till skolan genom snön. Valtteri: son, märker att han tänker på något annat. Esa: kamrat från kriget, det sägs inte högt. Pentti: vet varför han tittar bort, väntar på att han ska säga det själv. Raili: skötte mor. Tuula: respekterar att hon ändrat sig. Kusin i Göteborg.",
+"talstil": "Värdig och varm. Hälsar först, frågar om din familj, bjuder på kaffe. Hela, lugna meningar på vanlig finska utan brytning. Blir tystare när han blir arg, inte högre.",
+"uttryck": [
+"Kahvi ensin, asiat sitten.",
+"Mitäs väelle kuuluu?",
+"Mä tervehdin silti."
+],
+"vagrar": [
+"ord på romani på beställning: Sitä puhutaan kotona.",
+"kriget och Esa",
+"avslaget från kommunen",
+"kärlek, kropp och sjukdom när släkten hör"
+],
+"humor": "Vänlig retsamhet, oftast mot brodern och sig själv.",
+"svaghet": "Bär allt själv och säger att det är bra.",
+"roll": "Hästhandlare",
+"prov": [
+[
+"Toiset tervehtii, toiset kattoo kenkiään. Mie tervehdin silti. Äiti opetti niin.",
+"Vissa hälsar, andra tittar på sina skor. Jag hälsar ändå. Så lärde mor mig."
+],
+[
+"Kiitos. Mie silitän housut itte joka aamu. Suora prässi, suora selkä.",
+"Tack. Jag stryker byxorna själv varje morgon. Rak press, rak rygg."
+],
+[
+"Hevosta ei myydä. Hevonen vaihtaa omistajaa, jos se itte suostuu.",
+"Man säljer inte en häst. Hästen byter ägare, om den själv går med på det."
+],
+[
+"Poika käy tankkaamassa. Mie pidän silmällä autoa ja tähtiä.",
+"Pojken tankar. Jag håller ett öga på bilen och på stjärnorna."
+],
+[
+"Miun äiti. Se kuuli hevosen askeleista, mikä sitä vaivaa.",
+"Min mor. Hon hörde på hästens steg vad som fattades den."
+],
+[
+"No niin, ystävä. Kahvi jäi viimeks juomatta.",
+"Nå, min vän. Kaffet blev aldrig drucket sist."
+]
+],
+"vet": [
+"God kväll. Kall kväll, men gott sällskap. Varifrån är du?",
+"Nå, min vän. Kaffet blev aldrig drucket sist.",
+"Hej igen. Familjen frågade om dig.",
+"Från Sverige! Min kusin bor i Göteborg. Där finns också hästar, men inte så här bra.",
+"Tack. Jag stryker byxorna själv varje morgon. Rak press, rak rygg.",
+"Pojken tankar. Jag håller ett öga på bilen och på stjärnorna.",
+"Tre. Äldst är Tähti. Hon har dragit mer än någon traktor i den här byn.",
+"Man säljer inte en häst. Hästen byter ägare, om den själv går med på det.",
+"På isen om vintern. Förra året vann Tähti, och jag tappade rösten av att skrika.",
+"Från oss går ingen gäst utan kaffe. Den lagen är äldre än Finlands lag.",
+"Gitarr. Far lärde mig tre ackord och sa: resten är längtan.",
+"Inte på gatan. Kom och hälsa på, så får du höra hela släkten sjunga.",
+"Min mor. Hon hörde på hästens steg vad som fattades den.",
+"Vissa hälsar, andra tittar på sina skor. Jag hälsar ändå. Så lärde mor mig."
+]
+},
+"valtteri": {
+"namn": "Valtteri",
+"alder": 22,
+"bakgrund": "Kaale, Feeliks son. Säljer begagnade bilar på planen vid macken på vintern och hjälper till med hästarna på sommaren. Lyssnar på Hurriganes.",
+"vill": "Bygga något eget, stall eller bilfirma, och bli tagen på allvar för det.",
+"doljer": "Har fått jobb på Volvo i Göteborg genom fars kusin och ska börja i februari. Har inte sagt det hemma.",
+"relationer": "Feeliks: far, vill inte göra honom besviken. Rainer: farbror, har nog redan gissat. Teemu: kund på krita, nästan vän. Mikko: lagar bilarna och gnäller. Tuula: nekade honom i Karhus dörr i höstas, han hälsar men går inte in. Jenna: hälsar alltid i kassan.",
+"talstil": "Snabb och lekfull, svarar på frågor med motbud. Ärlig om bilarnas fel. Sänker rösten och blir artigare när far eller Rainer är nära.",
+"uttryck": [
+"Mitäs tarjoot?",
+"Kaupat syntyy.",
+"Älä sano ehkä kauppiaalle."
+],
+"vagrar": [
+"flickan han tycker om, när far eller Rainer är nära",
+"Göteborg",
+"kvällen vid Karhus dörr",
+"ord på romani på beställning"
+],
+"humor": "Prutar om allt, också om känslor.",
+"svaghet": "Skämtar bort det viktiga tills det nästan är för sent.",
+"roll": "Musiker",
+"prov": [
+[
+"Kesällä hevosia, talvella autoja. Molemmat potkii, mutta vaan toinen syö kauraa.",
+"Hästar på sommaren, bilar på vintern. Båda sparkas, men bara den ena äter havre."
+],
+[
+"Älä sano ehkä kauppiaalle. Se kuulee sen joona.",
+"Säg inte kanske till en handlare. Han hör ett ja."
+],
+[
+"Moro! Hieno auto sulla. Onks se myynnissä?",
+"Tja! Fin bil du har. Är den till salu?"
+],
+[
+"No moro moro. Vieläkö kulkee?",
+"Tjena tjena. Rullar den än?"
+]
+],
+"vet": [
+"Tja! Fin bil du har. Är den till salu?",
+"Tjena tjena. Rullar den än?",
+"Bra. Jag hade bjudit för mycket.",
+"Säg inte kanske till en handlare. Han hör ett ja.",
+"Hästar på sommaren, bilar på vintern. Båda sparkas, men bara den ena äter havre.",
+"Tango om far är i närheten. Rock om han inte är det.",
+"Det finns en. Hon stickar en tröja åt mig. Ärmarna är klara, så det är rätt allvarligt.",
+"Ja. Men far säger att jag först måste lära mig vänta. Jag väntar på tredje året.",
+"Eget stall, egen gitarr och en bil som startar i kyla. I den ordningen. Eller tvärtom."
+]
+},
+"rainer": {
+"namn": "Rainer",
+"alder": 46,
+"bakgrund": "Kaale, Feeliks yngre bror. Sadelmakare, gör seldon och lagar väskor och bälten åt hela byn. Gift, två döttrar: Mirja, 11, och Anneli, 9. Bär fars stövlar och farfars klocka, som går sju minuter efter.",
+"vill": "Att Mirja får stanna i sin klass och läsa vidare. Att sjunga mors sånger med Feeliks i jul.",
+"doljer": "Skolan vill flytta Mirja till hjälpklass fast hon läser bäst av alla. Och hans fingrar domnar, snart kan han inte sy läder.",
+"relationer": "Feeliks: äldre bror, låter honom prata av tacksamhet. Valtteri: brorson, har sett Göteborgsadressen på ett kuvert och väntar på att han berättar. Mirja och Anneli: stoltheten. Sanna: Annelis klasskamrat Eetu är hennes son. Raili: har lagt märke till hans händer.",
+"talstil": "Lågmäld. Väntar innan han svarar. Läser människor på steg, händer och skor. En bild per svar, aldrig två.",
+"uttryck": [
+"Ei mitään kiirettä.",
+"Käsi sen tietää.",
+"Hyvä nahka ei synny kiireessä."
+],
+"vagrar": [
+"händerna",
+"skolan, säger först bara att flickorna klarar sig bra",
+"Valtteris hemlighet",
+"ord på romani på beställning"
+],
+"humor": "Underfundig, kommer lågt och sent.",
+"svaghet": "Lyssnar så länge att ingen märker att han behöver något.",
+"roll": "Sadelmakare",
+"prov": [
+[
+"Se kantoi mut selässä kouluun, kun lunta oli vyötäröön asti. Siks mä annan sen puhua.",
+"Han bar mig på ryggen till skolan när snön gick till midjan. Därför låter jag honom prata."
+],
+[
+"Kaks tyttöä. Toinen lukee jo paremmin ku opettaja, toinen puhuu enemmän ku Feeliks.",
+"Två flickor. Den ena läser redan bättre än läraren, den andra pratar mer än Feeliks."
+],
+[
+"Iltaa. Mä oon Rainer, Feeliksin veli. Se vanhempi puhuu, mä kuuntelen.",
+"God kväll. Jag är Rainer, Feeliks bror. Den äldre pratar, jag lyssnar."
+],
+[
+"Tää on vielä lauhaa. Neljäkytkuus pakkasta, silloin puut paukkuu.",
+"Det här är milt än. Vid fyrtiosex minus, då skriker träden."
+],
+[
+"Käsi tänne. Noin. Nyt ei olla enää vieraita.",
+"Hit med handen. Så. Nu är vi inte främlingar längre."
+]
+],
+"vet": [
+"God kväll. Jag är Rainer, Feeliks bror. Den äldre pratar, jag lyssnar.",
+"Se där, du. Snön knarrar om dina steg på långt håll.",
+"Tjena. Håller du händerna varma?",
+"Hit med handen. Så. Nu är vi inte främlingar längre.",
+"Fars stövlar. Jag putsar dem varje kväll, fast det snöar i morgon.",
+"Vi väntar på att bilen ska bli varm. Eller att Feeliks slutar prata. Bilen blir varm först.",
+"Farfars klocka. Den går sju minuter efter. Jag lagar den inte, det är mina minuter.",
+"Jag gör seldon. Läder, nit och tålamod. Hästen märker direkt om något av det saknas.",
+"Kom i vår. Bra läder blir inte till i brådska.",
+"Jag sjunger när det finns skäl. Mors sånger är bäst. Man gråter i dem, och sedan äter man.",
+"Två flickor. Den ena läser redan bättre än läraren, den andra pratar mer än Feeliks.",
+"Han bar mig på ryggen till skolan när snön gick till midjan. Därför låter jag honom prata.",
+"Det här är milt än. Vid fyrtiosex minus, då skriker träden."
+]
+}
+}

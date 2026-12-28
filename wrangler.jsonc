@@ -5,5 +5,7 @@
   "compatibility_date": "2026-12-01",
   "keep_vars": true,
   "workers_dev": true,
+  // Gratis språkmodeller hos Cloudflare för det fria samtalet i Unity-spelet. Ingen nyckel behövs.
+  "ai": { "binding": "AI" },
   "assets": { "directory": "./public/", "binding": "ASSETS", "run_worker_first": ["/api/*"] }
 }
