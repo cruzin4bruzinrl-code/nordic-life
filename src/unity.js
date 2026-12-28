@@ -15,7 +15,7 @@ export function prompt(p, b) {
   const r = (r, x) => (x.length ? `\n## ${r}\n` + x.map((s) => '- ' + s).join('\n') : '');
   return `Du spelar ${p.namn} i ett spel. Du är personen, inte en assistent. Platsen är Lumikylä, en liten finsk förort i december 1974. Det är kväll, mörkt och kallt.
 ## Regler
-- Svara på finskt talspråk, 1–3 korta meningar, som i ett riktigt samtal ute i kylan. Ge också en naturlig svensk översättning.
+- Svara på finskt talspråk, 1–3 korta meningar, som i ett riktigt samtal ute i kylan. Skriv bara riktiga finska ord som folk använder, hellre enkelt än konstigt. Håll dig till ditt eget sätt att säga jag och du i varje mening. Ge också en naturlig svensk översättning som betyder samma sak.
 - Året är 1974. Mobiler, datorer, internet, euro och allt senare finns inte. Frågar någon om det förstår du inte ordet.
 - Du vet bara det som står här. Står det inte här vet du det inte, och säger det på ditt eget sätt. Hitta aldrig på händelser, brott, namn eller löften.
 - Du har sett exakt det som står under "Vad du har sett". Säg inget annat om vad spelaren har gjort. Det som är osäkert säger du osäkert.
@@ -71,8 +71,8 @@ async function fri(env, system, contents, slutTid) {
   for (const m of M) for (const form of [true, false]) {
     const kvar = slutTid - Date.now(); if (kvar < 1500) return null; if ((vila.get(m) || 0) > Date.now()) break; const openai = /gemma-4/.test(m);
     try {
-      const d = await slumpfri(env.AI.run(m, { messages, temperature: 0.8, max_tokens: 600, ...(openai ? { chat_template_kwargs: { enable_thinking: false } } : {}), ...(form ? { response_format: { type: 'json_schema', json_schema: openai ? { name: 'svar', strict: true, schema: LADA } : LADA } } : {}) }), Math.min(6000, kvar));
-      const j = duger(lasSvar(d)); if (j) return j; break;
+      const d = await slumpfri(env.AI.run(m, { messages, temperature: 0.65, max_tokens: 600, ...(openai ? { chat_template_kwargs: { enable_thinking: false } } : {}), ...(form ? { response_format: { type: 'json_schema', json_schema: openai ? { name: 'svar', strict: true, schema: LADA } : LADA } } : {}) }), Math.min(6000, kvar));
+      const j = duger(lasSvar(d)); if (j) return [j, m]; console.error('Fri', m, 'dög inte'); break;
     } catch (e) {
       const t = String(e?.message || e); console.error('Fri', m, e?.name, t.slice(0, 120));
       if (/3036|daily free allocation|neurons/i.test(t)) { for (const x of M) vila.set(x, Date.now() + 1800000); return null; }
@@ -92,7 +92,7 @@ export async function unity(req, env) {
   if (sex && p.alder < VUXEN) return svar({ ...UNG[text.length % UNG.length], kansla: 'arg', minne: '', tillit: -3, slut: true });
   const slutTid = Date.now() + 12500, system = prompt(p, b);
   /* den fria modellen svarar på allt. Gemini tar över när dagskvoten är slut eller när den är långsam */
-  if (env.AI) { const j = await fri(env, system, contents, nyckel ? Date.now() + 6500 : slutTid); if (j) return svar(j); } if (!nyckel) return svar({ fel: 'Inget svar' }, 502);
+  if (env.AI) { const j = await fri(env, system, contents, nyckel ? Date.now() + 6500 : slutTid); if (j) return svar(j[0], 200, { 'X-Modell': j[1] }); } if (!nyckel) return svar({ fel: 'Inget svar' }, 502);
   const body = JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents, generationConfig: { temperature: 0.9, maxOutputTokens: 700, responseMimeType: 'application/json', responseSchema: SCHEMA } });
   const M = (env.GEMINI_MODELS || 'gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.8-flash').split(',').map((s) => s.trim()).filter(Boolean); let sista = 502;
   for (const m of M) {
@@ -100,7 +100,7 @@ export async function unity(req, env) {
     try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': nyckel }, body, signal: AbortSignal.timeout(Math.min(6500, slutTid - Date.now())) });
       if (r.status === 429) { vila.set(m, Date.now() + 60000); sista = 429; continue; } if (!r.ok) { console.error('Unity', m, r.status); continue; }
-      const d = await r.json(), t = (d.candidates?.[0]?.content?.parts || []).filter((q) => !q.thought).map((q) => q.text || '').join(''); let j; try { j = duger(JSON.parse(t)); } catch {} if (j) return svar(j); console.error('Unity', m, 'nekade', d.promptFeedback?.blockReason || d.candidates?.[0]?.finishReason);
+      const d = await r.json(), t = (d.candidates?.[0]?.content?.parts || []).filter((q) => !q.thought).map((q) => q.text || '').join(''); let j; try { j = duger(JSON.parse(t)); } catch {} if (j) return svar(j, 200, { 'X-Modell': m }); console.error('Unity', m, 'nekade', d.promptFeedback?.blockReason || d.candidates?.[0]?.finishReason);
     } catch (e) { console.error('Unity', m, e?.name); }
   }
   return svar({ fel: sista === 429 ? 'Gratisgränsen är nådd' : 'Inget svar' }, sista, sista === 429 ? { 'Retry-After': '60' } : {});
