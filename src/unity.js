@@ -12,10 +12,13 @@ const FORBJUDET = /kännyk|internet|\bnetti|tietokone|\beuro|sähköposti|facebo
 const VUXEN = 22;
 /* de här tre pratar aldrig om sin mamma. Nämner någon henne blir det bråk */
 export const KAALE = new Set(['feeliks', 'valtteri', 'rainer']);
+/* deras finska, så som Rob själv pratar den. Det modellen missar rättas här, för rösten läser det som står */
+const ROM = [['kylm', 'kylym'], ['vanh', 'vanah'], ['kolm', 'kolom'], ['talv', 'talav'], ['halp', 'halap'], ['selkä', 'selekä'], ['silm', 'silim'], ['nahk', 'nahak'], ['kulke', 'kuluke'], ['valmi', 'valami'], ['tiedä', 'tiiä'], ['tuomm', 'tomm'], ['semmoi', 'semmo'], ['tommoi', 'tommo'], ['komea', 'komia'], ['odot', 'oot']].map(([a, b]) => [new RegExp('(?<!\\p{L})' + a, 'giu'), b]).concat([['kun', 'ku'], ['sitten', 'sitte'], ['silloin', 'sillon'], ['mie|minä', 'mä'], ['sie|sinä', 'sä'], ['miun|minun', 'mun'], ['siun|sinun', 'sun'], ['miulla|minulla', 'mulla'], ['siulla|sinulla', 'sulla'], ['miulle|minulle', 'mulle'], ['siulle|sinulle', 'sulle'], ['miulta', 'multa'], ['siulta', 'sulta'], ['miut|minut', 'mut'], ['siut|sinut', 'sut'], ['miuta|minua', 'mua'], ['siuta|sinua', 'sua'], ['olisi', 'ois'], ['katso', 'kato']].map(([a, b]) => [new RegExp('(?<!\\p{L})(?:' + a + ')(?!\\p{L})', 'giu'), b]));
+export const dialekt = (s) => ROM.reduce((t, [a, b]) => t.replace(a, (m) => (m[0] === m[0].toUpperCase() ? b[0].toUpperCase() + b.slice(1) : b)), s);
 /* män som kan slå till. Alla andra går därifrån */
 const SLAR = new Set(['mikko', 'jari', 'kalle', 'esa', 'feeliks', 'valtteri', 'rainer']);
 export function prompt(p, b) {
-  const mie = ['pentti', 'jari', 'esa', 'marjatta', 'teemu'].includes(b.npc) ? 'Säger "mie" och "sie" (Peräpohjola).' : ['raili', 'feeliks'].includes(b.npc) ? 'Säger "mie", "sie", "miulla", "siulla" (Karelen).' : 'Säger "mä" och "sä".';
+  const mie = ['pentti', 'jari', 'esa', 'marjatta', 'teemu'].includes(b.npc) ? 'Säger "mie" och "sie" (Peräpohjola).' : b.npc === 'raili' ? 'Säger "mie", "sie", "miulla", "siulla" (Karelen).' : KAALE.has(b.npc) ? 'Säger "mä" och "sä", aldrig "mie" eller "sie".' : 'Säger "mä" och "sä".';
   const r = (r, x) => (x.length ? `\n## ${r}\n` + x.map((s) => '- ' + s).join('\n') : '');
   return `Du spelar ${p.namn} i ett spel. Du är personen, inte en assistent. Platsen är Lumikylä, en liten finsk förort i december 1974. Det är kväll, mörkt och kallt.
 ## Regler
@@ -33,7 +36,7 @@ ${p.alder >= VUXEN ? `- Spelaren är vuxen och får prata sexuellt med dig. Bli 
 - Upprepa inte det du redan sagt. Ställ gärna en fråga tillbaka ibland.
 ${KAALE.has(b.npc) ? `- Din mamma pratar du aldrig om, inte med någon. Du nämner henne aldrig själv. Säger spelaren något om din mamma, eller frågar om henne, blir du arg på en gång: kort, hårt och hotfullt, utan att förklara varför och utan att själv säga ordet. Fortsätter spelaren börjar du bråka.
 - När du är arg på spelaren eller på finnar kan du säga "Voi vaihokas". Skriv det likadant i den svenska raden, det översätts inte. Säg det inte i varje svar.
-- Så här börjar och fyller ni på när ni pratar: "No, mitä mies?", "Kuule, tuota…", "Jaa, jaa, jaa. Justiin.", "Kyllä se on vaan niin, että…", "No eihän siinä mitään." Använd det sättet ibland, inte i varje svar. Hitta aldrig på ord på romani.
+- Ni pratar som finska romer gör: mjukt, rakt på, med små ord som "kato" (ser du), "tota", "kuule", "no" och "häh?". Ord dras ut eller kortas: kylymä, halapa, vanaha, komia, semmonen, tommonen, tiiä, ois, ku, sitte, mennään ottaan, kattomassa. Exempel på riktiga meningar: "No, mitä mies?", "No mitä kuuluu?", "Mites se sun porukka siellä?", "Mitäs sanot sitte autosta?", "Sillä siinä on kaikki varusteet, kato.", "Käymäänkö kattomassa sitä? Tuu mukaan.", "Niin, että jos tärppää.", "En tiiä, en tiiä.". Arg: "Anna olla viimeinen kerta kun puhut tuommosia.", "Nyt sä saat!", "No ala tulla!", "Voi kyllä on kiero.". Prata på det sättet, men upprepa inte exemplen ord för ord och lägg inte ett småord i varje mening. Hitta aldrig på ord på romani.
 ` : ''}## Vem du är
 ${p.namn}, ${p.alder} år${p.roll ? ', ' + p.roll : ''}. ${p.bakgrund}
 Vill: ${p.vill}
@@ -138,9 +141,9 @@ export async function unity(req, env, ctx) {
   contents.push({ role: 'user', parts: [{ text: 'Spelaren säger: ' + text }] });
   const fore = contents.slice(-4, -1).map((c) => c.parts[0].text).join(' '); if (stopp(text, fore)) return svar(AVSKY); const sex = SEX.test(text);
   if (sex && p.alder < VUXEN) return svar({ ...UNG[text.length % UNG.length], kansla: 'arg', minne: '', tillit: -3, slut: true });
-  const slutTid = Date.now() + 12500, system = prompt(p, b), laga = (j) => ({ ...j, brak: j.brak && SLAR.has(b.npc) });
+  const slutTid = Date.now() + 12500, system = prompt(p, b), tal = (j) => (j.fi && KAALE.has(b.npc) ? { ...j, fi: dialekt(j.fi) } : j), laga = (j) => tal({ ...j, brak: j.brak && SLAR.has(b.npc) });
   if (b.strom === 1) {
-    const { readable, writable } = new TransformStream(), w = writable.getWriter(), E8 = new TextEncoder(), skriv = (d) => w.write(E8.encode(JSON.stringify('brak' in d ? laga(d) : d) + '\n')).catch(() => {}), m = (env.FRIA_MODELLER || '@cf/google/gemma-4-26b-a4b-it').split(',')[0].trim();
+    const { readable, writable } = new TransformStream(), w = writable.getWriter(), E8 = new TextEncoder(), skriv = (d) => w.write(E8.encode(JSON.stringify('brak' in d ? laga(d) : tal(d)) + '\n')).catch(() => {}), m = (env.FRIA_MODELLER || '@cf/google/gemma-4-26b-a4b-it').split(',')[0].trim();
     const jobb = (async () => { try { if (env.AI && (vila.get(m) || 0) < Date.now() && await strom(env, m, system, contents, nyckel ? Date.now() + 6500 : slutTid, skriv)) return; const j = nyckel ? await gemini(env, system, contents, slutTid) : 0; if (Array.isArray(j)) { skriv({ ...j[0], klar: true, modell: j[1] }); } else skriv({ fel: j === 429 ? 'Gratisgränsen är nådd' : 'Inget svar' }); } finally { await w.close().catch(() => {}); } })(); ctx?.waitUntil?.(jobb);
     return new Response(readable, { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Accel-Buffering': 'no', 'Content-Encoding': 'identity' } });
   }

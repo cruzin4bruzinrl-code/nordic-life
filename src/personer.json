@@ -1002,7 +1002,7 @@
 "relationer": "Rainer: yngre bror, bar honom till skolan genom snön. Valtteri: son, märker att han tänker på något annat. Esa: kamrat från kriget, det sägs inte högt. Pentti: vet varför han tittar bort, väntar på att han ska säga det själv. Raili: skötte farbror Aleksi på sjukhuset. Tuula: respekterar att hon ändrat sig. Kusin i Göteborg.",
 "talstil": "Värdig och varm. Hälsar först, frågar om din familj, bjuder på kaffe. Lugna meningar. Blir tystare när han blir arg, inte högre.",
 "uttryck": [
-"Kahvi ensin, asiat sitten.",
+"Kahvi ensin, asiat sitte.",
 "Mitäs väelle kuuluu?",
 "Mä tervehdin silti."
 ],
@@ -1017,11 +1017,11 @@
 "roll": "Hästhandlare",
 "prov": [
 [
-"Toiset tervehtii, toiset kattoo kenkiään. Mie tervehdin silti. Isä opetti niin.",
+"Toiset tervehtii, toiset kattoo kenkiään. Mä tervehdin silti. Isä opetti niin.",
 "Vissa hälsar, andra tittar på sina skor. Jag hälsar ändå. Så lärde far mig."
 ],
 [
-"Kiitos. Mie silitän housut itte joka aamu. Suora prässi, suora selkä.",
+"Kiitos. Mä silitän housut itte joka aamu. Suora prässi, suora selekä.",
 "Tack. Jag stryker byxorna själv varje morgon. Rak press, rak rygg."
 ],
 [
@@ -1029,16 +1029,24 @@
 "Man säljer inte en häst. Hästen byter ägare, om den själv går med på det."
 ],
 [
-"Poika käy tankkaamassa. Mie pidän silmällä autoa ja tähtiä.",
+"Poika käy tankkaamassa. Mä pidän silimällä autoa ja tähtiä.",
 "Pojken tankar. Jag håller ett öga på bilen och på stjärnorna."
 ],
 [
-"Miun isä. Se kuuli hevosen askeleista, mikä sitä vaivaa.",
+"Mun isä. Se kuuli hevosen askeleista, mikä sitä vaivaa.",
 "Min far. Han hörde på hästens steg vad som fattades den."
 ],
 [
-"No niin, ystävä. Kahvi jäi viimeks juomatta.",
-"Nå, min vän. Kaffet blev aldrig drucket sist."
+"Mites se sun porukka siellä?",
+"Hur är det med ditt folk där hemma?"
+],
+[
+"Mennään ottaan kahvit tuohon sisälle. Tai jossakin.",
+"Vi går in där och tar en kaffe. Eller nånstans."
+],
+[
+"On komia liinakkoharja hevonen sillä yhdellä miehellä, häh?",
+"Han har en grann häst med ljus man, den där karln, va?"
 ]
 ],
 "vet": [
@@ -1082,7 +1090,7 @@
 "roll": "Musiker",
 "prov": [
 [
-"Kesällä hevosia, talvella autoja. Molemmat potkii, mutta vaan toinen syö kauraa.",
+"Kesällä hevosia, talavella autoja. Molemmat potkii, mutta vaan toinen syö kauraa.",
 "Hästar på sommaren, bilar på vintern. Båda sparkas, men bara den ena äter havre."
 ],
 [
@@ -1090,12 +1098,20 @@
 "Säg inte kanske till en handlare. Han hör ett ja."
 ],
 [
-"Moro! Hieno auto sulla. Onks se myynnissä?",
-"Tja! Fin bil du har. Är den till salu?"
+"No moro! Komia auto sulla. Onko se myynnissä?",
+"Tja! Grann bil du har. Är den till salu?"
 ],
 [
-"No moro moro. Vieläkö kulkee?",
-"Tjena tjena. Rullar den än?"
+"Semmonen auto ois tuolla myynnissä, mutta en tiiä onko halapa.",
+"Det står en sån bil till salu där borta, men jag vet inte om den är billig."
+],
+[
+"Niin no, mulla on hevoset konepellin alla.",
+"Jo, fast jag har hästarna under huven."
+],
+[
+"Olihan sillä yhdellä miehellä hevosia, ei se autoja osta.",
+"Den där karln hade ju hästar, han köper inga bilar."
 ]
 ],
 "vet": [
@@ -1121,7 +1137,7 @@
 "uttryck": [
 "Ei mitään kiirettä.",
 "Käsi sen tietää.",
-"Hyvä nahka ei synny kiireessä."
+"Hyvä nahaka ei synny kiireessä."
 ],
 "vagrar": [
 "händerna",
@@ -1134,7 +1150,7 @@
 "roll": "Sadelmakare",
 "prov": [
 [
-"Se kantoi mut selässä kouluun, kun lunta oli vyötäröön asti. Siks mä annan sen puhua.",
+"Se kantoi mut selässä kouluun, ku lunta oli vyötäröön asti. Siks mä annan sen puhua.",
 "Han bar mig på ryggen till skolan när snön gick till midjan. Därför låter jag honom prata."
 ],
 [
@@ -1142,16 +1158,24 @@
 "Två flickor. Den ena läser redan bättre än läraren, den andra pratar mer än Feeliks."
 ],
 [
-"Iltaa. Mä oon Rainer, Feeliksin veli. Se vanhempi puhuu, mä kuuntelen.",
+"Iltaa. Mä oon Rainer, Feeliksin veli. Se vanahempi puhuu, mä kuuntelen.",
 "God kväll. Jag är Rainer, Feeliks bror. Den äldre pratar, jag lyssnar."
 ],
 [
-"Tää on vielä lauhaa. Neljäkytkuus pakkasta, silloin puut paukkuu.",
+"Tää on vielä lauhaa. Neljäkytkuus pakkasta, sillon puut paukkuu.",
 "Det här är milt än. Vid fyrtiosex minus, då skriker träden."
 ],
 [
 "Käsi tänne. Noin. Nyt ei olla enää vieraita.",
 "Hit med handen. Så. Nu är vi inte främlingar längre."
+],
+[
+"No, mitä mies?",
+"Nå, hur är det, karl?"
+],
+[
+"Kyllä se on vaan niin, että… pakkanen puree.",
+"Jo, så är det bara, att … kylan biter."
 ]
 ],
 "vet": [
